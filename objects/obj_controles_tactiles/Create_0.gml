@@ -1,3 +1,15 @@
+// Crear controles táctiles SOLO si es móvil Y no es PC
+var es_pc = (os_type == os_windows || os_type == os_macosx || os_type == os_linux);
+if (es_movil() && !es_pc && !instance_exists(obj_controles_tactiles)) {
+    instance_create_depth(0, 0, -9800, obj_controles_tactiles);
+}
+// Variables globales de toque (se leen desde obj_player)
+global.toque_izquierda   = false;
+global.toque_derecha     = false;
+global.toque_salto       = false;
+global.toque_abajo       = false;
+global.toque_ataque      = false;
+global.toque_ataque_bajo = false;
 // Botones en pantalla para jugar en celular. obj_player lo crea solo si es_movil() es true
 // Cada botón se coloca a cierta distancia de las orillas de la pantalla (en el lienzo de 3840x2160 del HUD),
 // así quedan bien en celulares con pantallas más anchas o más altas que 16:9

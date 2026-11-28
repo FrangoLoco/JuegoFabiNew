@@ -1,3 +1,17 @@
+// 
+if (!variable_global_exists("toque_izquierda")) {
+    global.toque_izquierda   = false;
+    global.toque_derecha     = false;
+    global.toque_salto       = false;
+    global.toque_abajo       = false;
+    global.toque_ataque      = false;
+    global.toque_ataque_bajo = false;
+}
+
+// (
+if (es_movil() && !instance_exists(obj_controles_tactiles)) 
+    instance_create_depth(0, 0, -9800, obj_controles_tactiles);
+
 hsp = 0;
 vsp = 0;
 grv = 1;
@@ -131,3 +145,6 @@ curar = function(cantidad)
     vida = min(vida + cantidad, vida_max);
     return true;
 }
+
+// Indica si el jugador está actualmente en una escalera
+en_escalera = false; 

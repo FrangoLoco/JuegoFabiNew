@@ -46,5 +46,6 @@ global.toque_derecha = boton_derecha.presionado;
 global.toque_ataque = boton_ataque.recien;
 global.toque_ataque_bajo = boton_ataque_bajo.recien;
 global.toque_salto = boton_salto.recien;
+global.toque_arriba = boton_salto.presionado; // Mantener el salto sube escaleras
 global.toque_pausa = boton_pausa.recien;
 global.toque_inventario = boton_inventario.recien;

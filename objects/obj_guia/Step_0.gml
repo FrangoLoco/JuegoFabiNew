@@ -60,7 +60,9 @@ y += vsp;
 if (point_distance(x, y, obj_player.x, obj_player.y) > distancia_maxima) tiempo_lejos += 1;
 else tiempo_lejos = 0;
 
-if (tiempo_lejos > 90 || y > room_height + 500)
+// Solo reaparece si el jugador está parado en el suelo: si está saltando o en la escalera, aparecería en el aire y se caería
+var jugador_en_suelo = obj_player.en_suelo && !obj_player.en_escalera;
+if ((tiempo_lejos > 90 && jugador_en_suelo) || y > room_height + 500)
 {
     soltar_humo();
     colocar_junto_al_jugador();

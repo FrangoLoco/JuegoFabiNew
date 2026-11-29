@@ -1,17 +1,3 @@
-// 
-if (!variable_global_exists("toque_izquierda")) {
-    global.toque_izquierda   = false;
-    global.toque_derecha     = false;
-    global.toque_salto       = false;
-    global.toque_abajo       = false;
-    global.toque_ataque      = false;
-    global.toque_ataque_bajo = false;
-}
-
-// (
-if (es_movil() && !instance_exists(obj_controles_tactiles)) 
-    instance_create_depth(0, 0, -9800, obj_controles_tactiles);
-
 hsp = 0;
 vsp = 0;
 grv = 1;
@@ -97,6 +83,9 @@ crear_hitbox = function(_ataque)
 
 // Monedas globales (las muestra obj_hud)
 if (!variable_global_exists("monedas")) global.monedas = 0;
+global.monedas_al_entrar = global.monedas; // Al reiniciar la sala se regresa a estas (ver reiniciar_nivel)
+
+liberar_fondos_excepto(room); // Los fondos de la sala anterior ya no se usan
 
 global.sacudida = 0;
 global.combate = 0;
@@ -109,7 +98,7 @@ if (!instance_exists(obj_pausa)) instance_create_depth(0, 0, -10000, obj_pausa);
 if (!instance_exists(obj_hud)) instance_create_depth(0, 0, -9000, obj_hud);                // Vida y monedas
 if (!instance_exists(obj_inventario)) instance_create_depth(0, 0, -9500, obj_inventario);  // Inventario (se dibuja encima del HUD)
 if (!instance_exists(obj_guia)) instance_create_depth(x - 750, y, depth + 1, obj_guia);    // Guía que sigue al jugador
-if (es_movil() && !instance_exists(obj_controles_tactiles)) instance_create_depth(0, 0, -9800, obj_controles_tactiles); // Botones en pantalla (solo celular, encima del inventario)
+if (es_movil() && !instance_exists(obj_controles_tactiles)) instance_create_depth(0, 0, -9800, obj_controles_tactiles); // Botones en pantalla (solo celular o con PROBAR_CONTROLES_TACTILES)
 
 // Frame del HUD de salud
 obtener_frame_salud = function()
@@ -128,7 +117,7 @@ recibir_danio = function(cantidad, tiempo_inmunidad)
 
     if (vida <= 0)
     {
-        room_restart();
+        reiniciar_nivel();
     }
     else
     {
@@ -147,4 +136,5 @@ curar = function(cantidad)
 }
 
 // Indica si el jugador está actualmente en una escalera
-en_escalera = false; 
+en_escalera = false;
+en_suelo = false; 

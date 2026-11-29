@@ -2,7 +2,7 @@ var tecla_pausa = keyboard_check_pressed(vk_escape) || keyboard_check_pressed(or
 
 if (!pausado)
 {
-    if (tecla_pausa && instance_exists(obj_player)) pedir_pausa = true;
+    if (tecla_pausa && instance_exists(obj_player) && !instance_exists(obj_transicion)) pedir_pausa = true;
     exit;
 }
 

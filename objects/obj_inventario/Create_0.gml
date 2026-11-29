@@ -8,7 +8,12 @@ mensaje_inv = "";
 tiempo_mensaje = 0;
 
 max_slots_inv = 9; // Grid de 3x3, cada espacio se usa con su tecla del 1 al 9
-inventario_items = array_create(max_slots_inv, undefined); // Cada espacio guarda una estructura o undefined si está vacío
+// Cada espacio guarda una estructura o undefined si está vacío
+// Empieza con lo que se traía al entrar a la sala (lo guarda obj_transicion), así al reiniciar se regresa a eso
+if (variable_global_exists("inventario_al_entrar") && is_array(global.inventario_al_entrar))
+    inventario_items = variable_clone(global.inventario_al_entrar);
+else
+    inventario_items = array_create(max_slots_inv, undefined);
 escala_slots = array_create(max_slots_inv, 1); // Rebote del espacio al usar su objeto
 slot_seleccionado = 0; // Espacio que se muestra en la etiqueta de abajo (mouse o última tecla)
 mouse_anterior_x = device_mouse_x_to_gui(0);

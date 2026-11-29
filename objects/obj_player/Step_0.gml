@@ -1,3 +1,6 @@
+// Durante el fundido entre salas el jugador se queda quieto
+if (instance_exists(obj_transicion)) exit;
+
 // 1. Entradas de Control (teclado o botones táctiles en celular)
 var key_left = keyboard_check(vk_left) || keyboard_check(ord("A")) || global.toque_izquierda;
 var key_right = keyboard_check(vk_right) || keyboard_check(ord("D")) || global.toque_derecha;
@@ -6,61 +9,54 @@ var key_abajo = keyboard_check(vk_down) || keyboard_check(ord("S")) || global.to
 var key_ataque = keyboard_check_pressed(ord("Z")) || global.toque_ataque;
 var key_ataque_bajo = keyboard_check_pressed(ord("C")) || (key_ataque && key_abajo) || global.toque_ataque_bajo; 
 
-var en_suelo = place_meeting(x, y + 1, obj_colision);
+en_suelo = place_meeting(x, y + 1, obj_colision); // Variable de instancia: la lee obj_guia
 
 // 2. Físicas y Escaleras
 var move = key_right - key_left;
 hsp = move * walksp;
 vsp = vsp + grv;
 
-// Buscamos la escalera
+// --- ESCALERA ---
+// Solo cuenta si ya está activada (aparece al pisar obj_boton; mientras tanto está invisible)
 var obj_esc = instance_place(x, y, obj_escalera);
+if (obj_esc != noone && !obj_esc.visible) obj_esc = noone;
 
-// --- DETECCIÓN DE ESCALERA ---
-if (obj_esc != noone)
-{
-    // Si el jugador está tocando la escalera y presiona Arriba o Abajo
-    if (key_abajo || keyboard_check(vk_up) || keyboard_check(ord("W"))) 
-    {
-        en_escalera = true;
-    }
-}
-else
-{
-    // Si se sale del área de la escalera (por ejemplo, llega al final), se desactiva
-    en_escalera = false;
-}
+// Arriba/abajo con W/S o las flechas. En celular, mantener el botón de salto sube
+var key_arriba = keyboard_check(vk_up) || keyboard_check(ord("W")) || global.toque_arriba;
 
-// --- LÓGICA MIENTRAS ESTÁ EN LA ESCALERA ---
+if (obj_esc == noone) en_escalera = false;
+else if ((key_arriba || key_abajo) && estado == "libre") en_escalera = true;
+
 if (en_escalera)
 {
-    vsp = 0; // Anula gravedad
-    hsp = 0; // Anula movimiento horizontal
-    
-    // Movimiento vertical
+    hsp = 0;
+    vsp = 0; // Sin gravedad
     var vel_escalera = walksp * 0.7;
-    if (key_abajo) vsp = vel_escalera;
-    if (key_jump || keyboard_check(vk_up) || keyboard_check(ord("W"))) vsp = -vel_escalera;
-    
-    // Centrar al jugador SOLO si está tocando la escalera (evita que se salga por los lados)
-    if (obj_esc != noone) {
-        x = lerp(x, obj_esc.x, 0.2); 
-    }
+    if (key_arriba) vsp = -vel_escalera;
+    else if (key_abajo) vsp = vel_escalera;
 
-    // Colisión al subir/bajar (no atravesar techos)
-    if (place_meeting(x, y + vsp, obj_colision))
+    // El sprite de escalar está de lado: las manos y las botas van hacia donde mira,
+    // así que se pone a un lado del palo de la escalera (el sprite de la escalera tiene mucho espacio vacío)
+    var desfase_escalera = 300; // Ajústenlo si las manos no quedan sobre la escalera
+    var centro_escalera = (obj_esc.bbox_left + obj_esc.bbox_right) / 2;
+    var objetivo_x = centro_escalera - direccion_visual * desfase_escalera;
+    if (place_meeting(objetivo_x, y, obj_colision)) objetivo_x = centro_escalera; // Que no se meta en una pared
+    x = lerp(x, objetivo_x, 0.2);
+
+    // Subiendo atraviesa los techos y plataformas. Bajando, al llegar al suelo se suelta
+    if (vsp > 0 && place_meeting(x, y + vsp, obj_colision))
     {
-        while (!place_meeting(x, y + sign(vsp), obj_colision)) y += sign(vsp);
+        while (!place_meeting(x, y + 1, obj_colision)) y += 1;
         vsp = 0;
+        en_escalera = false;
     }
     y += vsp;
 
-    // Salir de la escalera si presiona salto en el borde superior
-    if (key_jump && !place_meeting(x, y - 5, obj_escalera)) 
-    {
-        en_escalera = false;
-        vsp = jumpsp; 
-    }
+    // Caminar hacia un lado lo suelta (si no está metido dentro de una plataforma)
+    if (move != 0 && !place_meeting(x, y, obj_colision)) en_escalera = false;
+
+    // Llegar hasta arriba lleva a la siguiente sala
+    if (bbox_top <= obj_esc.bbox_top && obj_esc.sala_destino != -1) ir_a_sala(obj_esc.sala_destino);
 }
 else
 {
@@ -137,6 +133,8 @@ else
         else { sprite_index = spr_player_caminar; }
     }
 }
+
+image_speed = (en_escalera && vsp == 0) ? 0 : 1; // Quieto en la escalera no mueve brazos ni piernas
 
 // 5b. Sonido de pasos (no suena en la escalera)
 var caminando = (estado == "libre") && !en_escalera && place_meeting(x, y + 1, obj_colision) && (hsp != 0);

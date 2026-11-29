@@ -86,8 +86,7 @@ elegir_opcion = function()
 
         case 2: // Reiniciar nivel
             quitar_pausa();
-            audio_stop_all(); // obj_sonido_fondo vuelve a poner la música al reiniciar
-            room_restart();
+            reiniciar_nivel();
             break;
 
         case 3: // Regresar a la pantalla de inicio

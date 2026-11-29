@@ -1,19 +1,9 @@
 tiempo += 1;
 aparicion = lerp(aparicion, 1, 0.15);
 
-// Fundido: al entrar aclara, al elegir JUGAR oscurece y cambia a la primera sala del juego
-if (saliendo)
-{
-    fundido = min(fundido + 0.03, 1);
-    if (fundido >= 1)
-    {
-        audio_stop_sound(musica);
-        io_clear(); // Que la tecla con la que se eligió JUGAR no haga saltar al jugador
-        room_goto_next(); // Siguiente sala en el orden de salas (rm_menu debe ser la primera)
-    }
-    exit;
-}
-fundido = max(fundido - 0.03, 0);
+// Al elegir JUGAR, obj_transicion oscurece la pantalla y cambia de sala cuando cargan los fondos
+if (saliendo) exit;
+fundido = max(fundido - 0.06, 0);
 
 // Mientras el panel de opciones está abierto, él maneja las teclas. Al cerrarse, los botones vuelven a entrar
 var hay_panel = instance_exists(obj_panel_opciones);

@@ -21,7 +21,7 @@
     "name":"spr_fondo2_3_0",
     "path":"sprites/spr_fondo2_3_0/spr_fondo2_3_0.yy",
   },
-  "spriteNoExport":false,
+  "spriteNoExport":true,
   "textureGroupId":{
     "name":"tg_fondo2",
     "path":"texturegroups/tg_fondo2",

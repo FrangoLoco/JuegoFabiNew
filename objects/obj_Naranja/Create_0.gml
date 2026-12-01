@@ -29,7 +29,7 @@ image_yscale = 2;
 
 // Variables de gravedad (NUEVO)
 vel_v = 0;
-gravedad = 0.5;
+gravedad = 1;
 vel_max = 12;
 
 // Variables de detección y ataque

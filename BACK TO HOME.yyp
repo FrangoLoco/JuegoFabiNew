@@ -49,7 +49,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.1.0.27",
+    "IDEVersion":"2024.14.4.222",
   },
   "name":"BACK TO HOME",
   "resources":[
@@ -77,8 +77,8 @@
     {"id":{"name":"obj_rama","path":"objects/obj_rama/obj_rama.yy",},},
     {"id":{"name":"obj_semilla","path":"objects/obj_semilla/obj_semilla.yy",},},
     {"id":{"name":"obj_sonido_fondo","path":"objects/obj_sonido_fondo/obj_sonido_fondo.yy",},},
-    {"id":{"name":"obj_transicion","path":"objects/obj_transicion/obj_transicion.yy",},},
     {"id":{"name":"obj_texto_flotante","path":"objects/obj_texto_flotante/obj_texto_flotante.yy",},},
+    {"id":{"name":"obj_transicion","path":"objects/obj_transicion/obj_transicion.yy",},},
     {"id":{"name":"rm_01","path":"rooms/rm_01/rm_01.yy",},},
     {"id":{"name":"rm_02","path":"rooms/rm_02/rm_02.yy",},},
     {"id":{"name":"rm_03","path":"rooms/rm_03/rm_03.yy",},},

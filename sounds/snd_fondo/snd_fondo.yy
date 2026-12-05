@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":158.4849,
+  "duration":116.89796,
   "exportDir":"",
   "name":"snd_fondo",
   "parent":{

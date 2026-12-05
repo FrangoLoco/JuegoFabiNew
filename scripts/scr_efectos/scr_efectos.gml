@@ -18,3 +18,59 @@ function crear_particulas(_x, _y, _cantidad, _color, _fuerza)
         particula.color = _color;
     }
 }
+
+// Reinicia la sala como si se entrara de nuevo (al morir o desde la pausa)
+// Las monedas regresan a las que se tenían al entrar (las guarda obj_player al crearse)
+function reiniciar_nivel()
+{
+    global.monedas = global.monedas_al_entrar;
+    audio_stop_all(); // obj_sonido_fondo vuelve a poner la música al reiniciar
+    room_restart();
+}
+
+// Cambia de sala con fundido a negro, esperando a que carguen sus fondos (ver obj_transicion)
+function ir_a_sala(_sala)
+{
+    if (instance_exists(obj_transicion)) return;
+    var _transicion = instance_create_depth(0, 0, -20000, obj_transicion);
+    _transicion.destino = _sala;
+    cargar_fondos(_sala); // Que empiece a cargar desde ya
+}
+
+// Los fondos de cada sala están en su propio grupo de texturas dinámico ("" si la sala no tiene)
+// Si agregan otra sala con fondo, pónganla aquí
+function grupo_fondos(_sala)
+{
+    if (_sala == rm_01) return "tg_fondo1";
+    if (_sala == rm_02) return "tg_fondo2";
+    return "";
+}
+
+// Empieza a cargar en segundo plano los fondos de una sala. Devuelve true cuando ya se pueden dibujar
+function cargar_fondos(_sala)
+{
+    var _grupo = grupo_fondos(_sala);
+    if (_grupo == "") return true;
+
+    var _estado = texturegroup_get_status(_grupo);
+    if (_estado == texturegroup_status_unloaded) texturegroup_load(_grupo);
+    return _estado == texturegroup_status_loaded || _estado == texturegroup_status_fetched;
+}
+
+// Saca de la memoria los fondos de todas las salas menos la indicada (son muy pesados para tener dos a la vez)
+function liberar_fondos_excepto(_sala)
+{
+    var _grupos = ["tg_fondo1", "tg_fondo2"];
+    for (var i = 0; i < array_length(_grupos); i++)
+    {
+        if (_grupos[i] != grupo_fondos(_sala) && texturegroup_get_status(_grupos[i]) != texturegroup_status_unloaded)
+            texturegroup_unload(_grupos[i]);
+    }
+}
+
+// Avisa que los enemigos están atacando al jugador. Mientras dure (en fotogramas) el guía se esconde (ver obj_guia)
+function avisar_combate(_duracion)
+{
+    if (!variable_global_exists("combate")) global.combate = 0;
+    global.combate = max(global.combate, _duracion);
+}

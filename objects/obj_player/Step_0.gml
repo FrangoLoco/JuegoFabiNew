@@ -1,68 +1,125 @@
-// Temporizador del mensaje de alerta
-if (tiempo_mensaje > 0) {
-    tiempo_mensaje -= 1;
-}
+// Durante el fundido entre salas el jugador se queda quieto
+if (instance_exists(obj_transicion)) exit;
 
-// Abrir/Cerrar Inventario
-if (keyboard_check_pressed(ord("X")))
-{
-    inventario_abierto = !inventario_abierto;
-    
-    // Si cerramos el inventario, borramos el mensaje de error de golpe
-    if (!inventario_abierto) {
-        tiempo_mensaje = 0;
-    }
-}
-inventario_alpha = lerp(inventario_alpha, inventario_abierto ? 1 : 0, 0.2);
+// 1. Entradas de Control (teclado o botones táctiles en celular)
+var key_left = keyboard_check(vk_left) || keyboard_check(ord("A")) || global.toque_izquierda;
+var key_right = keyboard_check(vk_right) || keyboard_check(ord("D")) || global.toque_derecha;
+var key_jump = keyboard_check_pressed(vk_space) || keyboard_check_pressed(vk_up) || keyboard_check_pressed(ord("W")) || global.toque_salto;
+var key_abajo = keyboard_check(vk_down) || keyboard_check(ord("S")) || global.toque_abajo;
+var key_ataque = keyboard_check_pressed(ord("Z")) || global.toque_ataque;
+var key_ataque_bajo = keyboard_check_pressed(ord("C")) || (key_ataque && key_abajo) || global.toque_ataque_bajo; 
 
-// 1. Entradas de Control
-var key_left = keyboard_check(vk_left) || keyboard_check(ord("A"));
-var key_right = keyboard_check(vk_right) || keyboard_check(ord("D"));
-var key_jump = keyboard_check_pressed(vk_space) || keyboard_check_pressed(vk_up) || keyboard_check_pressed(ord("W"));
-var key_ataque = keyboard_check_pressed(ord("Z")); 
+en_suelo = place_meeting(x, y + 1, obj_colision); // Variable de instancia: la lee obj_guia
 
-// 2. Físicas
+// 2. Físicas y Escaleras
 var move = key_right - key_left;
 hsp = move * walksp;
 vsp = vsp + grv;
 
-if (place_meeting(x, y + 1, obj_colision)) && (key_jump)
+// --- ESCALERA ---
+// Solo cuenta si ya está activada (aparece al pisar obj_boton; mientras tanto está invisible)
+var obj_esc = instance_place(x, y, obj_escalera);
+if (obj_esc != noone && !obj_esc.visible) obj_esc = noone;
+
+// Arriba/abajo con W/S o las flechas. En celular, mantener el botón de salto sube
+var key_arriba = keyboard_check(vk_up) || keyboard_check(ord("W")) || global.toque_arriba;
+
+if (obj_esc == noone) en_escalera = false;
+else if ((key_arriba || key_abajo) && estado == "libre") en_escalera = true;
+
+if (en_escalera)
 {
-    vsp = jumpsp;
-    audio_play_sound(snd_salto, 1, false);
+    hsp = 0;
+    vsp = 0; // Sin gravedad
+    var vel_escalera = walksp * 0.7;
+    if (key_arriba) vsp = -vel_escalera;
+    else if (key_abajo) vsp = vel_escalera;
+
+    // El sprite de escalar está de lado: las manos y las botas van hacia donde mira,
+    // así que se pone a un lado del palo de la escalera (el sprite de la escalera tiene mucho espacio vacío)
+    var desfase_escalera = 300; // Ajústenlo si las manos no quedan sobre la escalera
+    var centro_escalera = (obj_esc.bbox_left + obj_esc.bbox_right) / 2;
+    var objetivo_x = centro_escalera - direccion_visual * desfase_escalera;
+    if (place_meeting(objetivo_x, y, obj_colision)) objetivo_x = centro_escalera; // Que no se meta en una pared
+    x = lerp(x, objetivo_x, 0.2);
+
+    // Subiendo atraviesa los techos y plataformas. Bajando, al llegar al suelo se suelta
+    if (vsp > 0 && place_meeting(x, y + vsp, obj_colision))
+    {
+        while (!place_meeting(x, y + 1, obj_colision)) y += 1;
+        vsp = 0;
+        en_escalera = false;
+    }
+    y += vsp;
+
+    // Caminar hacia un lado lo suelta (si no está metido dentro de una plataforma)
+    if (move != 0 && !place_meeting(x, y, obj_colision)) en_escalera = false;
+
+    // Llegar hasta arriba lleva a la siguiente sala
+    if (bbox_top <= obj_esc.bbox_top && obj_esc.sala_destino != -1) ir_a_sala(obj_esc.sala_destino);
+}
+else
+{
+    // --- FÍSICAS NORMALES (suelo, aire, salto) ---
+    var bloqueado = (estado == "atacando" && !ataque_actual.moverse);
+
+    if (en_suelo && key_jump && !bloqueado)
+    {
+        vsp = jumpsp;
+        audio_play_sound(snd_salto, 1, false);
+    }
+
+    // Colisiones normales
+    if (place_meeting(x + hsp, y, obj_colision))
+    {
+        while (!place_meeting(x + sign(hsp), y, obj_colision)) x += sign(hsp);
+        hsp = 0;
+    }
+    x += hsp;
+
+    if (place_meeting(x, y + vsp, obj_colision))
+    {
+        while (!place_meeting(x, y + sign(vsp), obj_colision)) y += sign(vsp);
+        vsp = 0;
+    }
+    y += vsp;
 }
 
 // 3. Ataque
-if (key_ataque) && (estado == "libre")
+if (estado == "libre" && !en_escalera) // No puede atacar mientras escala
 {
-    estado = "atacando";
-    image_index = 0;
-    audio_play_sound(snd_cuchillo, 1, false);
-    var hitbox = instance_create_depth(x, y - 30, depth, obj_hitbox_ataque);
-    hitbox.image_xscale = direccion_visual; 
-    hitbox.danio = danio_ataque;
-    alarm[1] = 40; 
+    if (key_ataque_bajo && en_suelo) iniciar_ataque(ataque_bajo);
+    else if (key_ataque || key_ataque_bajo) iniciar_ataque(ataque_alto);
 }
 
-// 4. Colisiones
-if (place_meeting(x + hsp, y, obj_colision))
-{
-    while (!place_meeting(x + sign(hsp), y, obj_colision)) x += sign(hsp);
-    hsp = 0;
-}
-x += hsp;
-
-if (place_meeting(x, y + vsp, obj_colision))
-{
-    while (!place_meeting(x, y + sign(vsp), obj_colision)) y += sign(vsp);
-    vsp = 0;
-}
-y += vsp;
-
-// 5. Renderizado jerárquico
 if (estado == "atacando")
 {
-    sprite_index = spr_player_cuchillo;
+    tiempo_ataque += 1;
+
+    if (!ataque_actual.moverse)
+    {
+        hsp = impulso_ataque * direccion_visual;
+        impulso_ataque *= 0.85;
+    }
+
+    if (tiempo_ataque == ataque_actual.golpe_inicio)
+    {
+        crear_hitbox(ataque_actual);
+        impulso_ataque = ataque_actual.impulso;
+        if (ataque_actual.impulso > 0) crear_particulas(x, y, 6, make_color_rgb(150, 120, 90), 15);
+    }
+
+    if (tiempo_ataque >= ataque_actual.duracion) estado = "libre";
+}
+
+// 4. Renderizado jerárquico
+if (estado == "atacando")
+{
+    sprite_index = ataque_actual.sprite;
+}
+else if (en_escalera) // Sprite de escalera
+{
+    sprite_index = spr_player_escalera;
 }
 else
 {
@@ -77,49 +134,18 @@ else
     }
 }
 
-// 5b. Sonido de pasos
-var caminando = (estado == "libre") && place_meeting(x, y + 1, obj_colision) && (hsp != 0);
-if (caminando && !audio_is_playing(snd_pasos)) { audio_play_sound(snd_pasos, 1, true); }
-else if (!caminando && audio_is_playing(snd_pasos)) { audio_stop_sound(snd_pasos); }
+image_speed = (en_escalera && vsp == 0) ? 0 : 1; // Quieto en la escalera no mueve brazos ni piernas
+
+// 5b. Sonido de pasos (no suena en la escalera)
+var caminando = (estado == "libre") && !en_escalera && place_meeting(x, y + 1, obj_colision) && (hsp != 0);
+if (caminando && !audio_is_playing(snd_pasos)) 
+{ 
+    audio_play_sound(snd_pasos, 1, true); 
+}
+else if (!caminando && audio_is_playing(snd_pasos)) 
+{ 
+    audio_stop_sound(snd_pasos); 
+}
 
 // 6. Orientación visual
-if (hsp != 0) direccion_visual = sign(hsp);
-
-// 7. Monedas HUD
-if (monedas_hud < global.monedas)
-{
-    temporizador_monedas -= 1;
-    if (temporizador_monedas <= 0)
-    {
-        monedas_hud += 1;
-        escala_monedas = 1.4;
-        temporizador_monedas = 8;
-    }
-}
-else { monedas_hud = global.monedas; }
-escala_monedas = lerp(escala_monedas, 1, 0.15);
-
-// 8. Uso de Hongo
-if (inventario_abierto) 
-{
-    if (keyboard_check_pressed(ord("E"))) 
-    {
-        var resultado = usar_hongo();
-        
-        switch (resultado)
-        {
-            case "usado":
-					//nota: busquen sonidos plebada
-                // audio_play_sound(snd_curacion, 1, false);
-                break;
-            case "sin_hongos":
-                mensaje_inv = "No tienes hongos en el inventario.";
-                tiempo_mensaje = 120;
-                break;
-            case "vida_llena":
-                mensaje_inv = "Tu vida ya esta al maximo.";
-                tiempo_mensaje = 120;
-                break;
-        }
-    }
-}
+if (hsp != 0 && estado == "libre" && !en_escalera) direccion_visual = sign(hsp);

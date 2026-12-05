@@ -23,9 +23,17 @@ creditos = [
     "Nissy Nini",
 ];
 
-// Fundido a negro: empieza en negro y aclara. Al elegir JUGAR se oscurece y cambia de sala
+// Fundido a negro: empieza en negro y aclara. Al elegir JUGAR, obj_transicion se encarga del cambio de sala
 fundido = 1;
 saliendo = false;
+
+// Cada partida nueva empieza sin monedas ni objetos
+global.monedas = 0;
+global.inventario_al_entrar = undefined;
+
+// Los fondos de la primera sala empiezan a cargar en segundo plano mientras se ve el menú
+liberar_fondos_excepto(room_next(room));
+cargar_fondos(room_next(room));
 
 // Para que el mouse solo cambie la selección cuando se mueve
 mouse_anterior_x = device_mouse_x_to_gui(0);
@@ -67,6 +75,7 @@ elegir_principal = function()
         case 0: // Jugar: se oscurece la pantalla y la música se apaga poco a poco
             saliendo = true;
             audio_sound_gain(musica, 0, 600);
+            ir_a_sala(room_next(room)); // Siguiente sala en el orden de salas (rm_menu debe ser la primera)
             break;
         case 1: instance_create_depth(0, 0, -15000, obj_panel_opciones); break;
         case 2: cambiar_pantalla("creditos"); break;

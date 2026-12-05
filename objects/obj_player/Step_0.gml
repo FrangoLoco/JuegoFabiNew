@@ -7,7 +7,7 @@ var key_right = keyboard_check(vk_right) || keyboard_check(ord("D")) || global.t
 var key_jump = keyboard_check_pressed(vk_space) || keyboard_check_pressed(vk_up) || keyboard_check_pressed(ord("W")) || global.toque_salto;
 var key_abajo = keyboard_check(vk_down) || keyboard_check(ord("S")) || global.toque_abajo;
 var key_ataque = keyboard_check_pressed(ord("Z")) || global.toque_ataque;
-var key_ataque_bajo = keyboard_check_pressed(ord("C")) || (key_ataque && key_abajo) || global.toque_ataque_bajo; 
+var key_ataque_bajo = keyboard_check_pressed(ord("X")) || (key_ataque && key_abajo) || global.toque_ataque_bajo; 
 
 en_suelo = place_meeting(x, y + 1, obj_colision); // Variable de instancia: la lee obj_guia
 

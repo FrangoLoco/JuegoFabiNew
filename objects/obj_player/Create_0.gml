@@ -1,7 +1,7 @@
 hsp = 0;
 vsp = 0;
 grv = 1;
-walksp = 15;
+walksp = 25;
 jumpsp = -40;
 vida_max = 100;
 vida = vida_max;

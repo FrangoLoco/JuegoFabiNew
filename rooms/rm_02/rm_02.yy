@@ -16,22 +16,28 @@
     {"name":"inst_3FCD6DC3","path":"rooms/rm_02/rm_02.yy",},
     {"name":"inst_4A44A702","path":"rooms/rm_02/rm_02.yy",},
     {"name":"inst_5F470DD6","path":"rooms/rm_02/rm_02.yy",},
+    {"name":"inst_7D14A5E8","path":"rooms/rm_02/rm_02.yy",},
+    {"name":"inst_9FC01EA","path":"rooms/rm_02/rm_02.yy",},
   ],
   "isDnd":false,
   "layers":[
     {"$GMRInstanceLayer":"","%Name":"Instances","depth":0,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
-        {"$GMRInstance":"v4","%Name":"inst_3F223F25","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_3F223F25","objectId":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1632.0,"y":1984.0,},
-        {"$GMRInstance":"v4","%Name":"inst_247AC60E","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_247AC60E","objectId":{"name":"obj_colision","path":"objects/obj_colision/obj_colision.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":212.5,"scaleY":4.0,"x":0.0,"y":3968.0,},
+        {"$GMRInstance":"v4","%Name":"inst_3F223F25","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_3F223F25","objectId":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":416.0,"y":3680.0,},
+        {"$GMRInstance":"v4","%Name":"inst_247AC60E","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_247AC60E","objectId":{"name":"obj_colision","path":"objects/obj_colision/obj_colision.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":234.5,"scaleY":4.0,"x":0.0,"y":3968.0,},
         {"$GMRInstance":"v4","%Name":"inst_5E085BB3","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_5E085BB3","objectId":{"name":"obj_sonido_fondo","path":"objects/obj_sonido_fondo/obj_sonido_fondo.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":33.0,"scaleY":31.0,"x":192.0,"y":128.0,},
         {"$GMRInstance":"v4","%Name":"inst_124E5094","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_124E5094","objectId":{"name":"obj_Naranja","path":"objects/obj_Naranja/obj_Naranja.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":5856.0,"y":-256.0,},
         {"$GMRInstance":"v4","%Name":"inst_4A44A702","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_4A44A702","objectId":{"name":"obj_Naranja","path":"objects/obj_Naranja/obj_Naranja.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":8928.0,"y":-800.0,},
-        {"$GMRInstance":"v4","%Name":"inst_9B7EE00","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_9B7EE00","objectId":{"name":"obj_rama","path":"objects/obj_rama/obj_rama.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":2496.0,"y":3488.0,},
+        {"$GMRInstance":"v4","%Name":"inst_9B7EE00","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_9B7EE00","objectId":{"name":"obj_rama","path":"objects/obj_rama/obj_rama.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1056.0,"y":3520.0,},
         {"$GMRInstance":"v4","%Name":"inst_454DF049","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_454DF049","objectId":{"name":"obj_piedra_inutil","path":"objects/obj_piedra_inutil/obj_piedra_inutil.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":4992.0,"y":3584.0,},
         {"$GMRInstance":"v4","%Name":"inst_234C1710","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_234C1710","objectId":{"name":"obj_hongo","path":"objects/obj_hongo/obj_hongo.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":9504.0,"y":3520.0,},
         {"$GMRInstance":"v4","%Name":"inst_3FCD6DC3","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_3FCD6DC3","objectId":{"name":"obj_pedazo_papel","path":"objects/obj_pedazo_papel/obj_pedazo_papel.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":6944.0,"y":3520.0,},
         {"$GMRInstance":"v4","%Name":"inst_5F470DD6","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_5F470DD6","objectId":{"name":"obj_Naranja","path":"objects/obj_Naranja/obj_Naranja.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":11744.0,"y":-1312.0,},
+        {"$GMRInstance":"v4","%Name":"inst_7D14A5E8","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_7D14A5E8","objectId":{"name":"obj_tabla","path":"objects/obj_tabla/obj_tabla.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":14208.0,"y":3872.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
-    {"$GMRTileLayer":"","%Name":"Tiles_14_4","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_14_4","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRInstanceLayer":"","%Name":"comerciante","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
+        {"$GMRInstance":"v4","%Name":"inst_9FC01EA","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_9FC01EA","objectId":{"name":"obj_comerciante","path":"objects/obj_comerciante/obj_comerciante.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":2016.0,"y":3200.0,},
+      ],"layers":[],"name":"comerciante","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
+    {"$GMRTileLayer":"","%Name":"Tiles_14_4","depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_14_4","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -11987,-2147483648,1,0,-3041,-2147483648,-11,0,-224,-2147483648,11,1,2,3,4,5,6,7,8,9,10,0,-224,-2147483648,
           10,18,19,20,21,22,23,24,25,26,27,-225,-2147483648,10,35,36,37,38,39,40,41,42,43,44,-225,-2147483648,
           10,52,53,54,55,56,57,58,59,60,61,-225,-2147483648,10,69,70,71,72,73,74,75,76,77,78,-225,-2147483648,
@@ -42,7 +48,7 @@
           205,206,207,208,209,210,211,212,213,214,-225,-2147483648,10,222,223,224,225,226,227,228,229,230,231,
           -225,-2147483648,11,239,240,241,242,243,244,245,246,247,248,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_14_4","path":"tilesets/ts_fondo2_14_4/ts_fondo2_14_4.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_14_3","depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_14_3","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_14_3","depth":300,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_14_3","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -11504,-2147483648,10,1,2,3,4,5,6,7,8,9,10,-225,-2147483648,10,18,19,20,21,22,23,24,25,26,27,-225,-2147483648,
           10,35,36,37,38,39,40,41,42,43,44,-225,-2147483648,10,52,53,54,55,56,57,58,59,60,61,-225,-2147483648,
           10,69,70,71,72,73,74,75,76,77,78,-225,-2147483648,10,86,87,88,89,90,91,92,93,94,95,-225,-2147483648,
@@ -53,7 +59,7 @@
           -225,-2147483648,10,222,223,224,225,226,227,228,229,230,231,-225,-2147483648,10,239,240,241,242,243,
           244,245,246,247,248,-225,-2147483648,10,256,257,258,259,260,261,262,263,264,265,-3526,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_14_3","path":"tilesets/ts_fondo2_14_3/ts_fondo2_14_3.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_14_2","depth":300,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_14_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_14_2","depth":400,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_14_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -223,-2147483648,-11,0,-223,-2147483648,-12,0,-221,-2147483648,-14,0,-220,-2147483648,-15,0,-219,-2147483648,
           -16,0,-217,-2147483648,-18,0,-217,-2147483648,-18,0,-217,-2147483648,-19,0,-216,-2147483648,-19,0,-213,
           -2147483648,-22,0,-213,-2147483648,-22,0,-213,-2147483648,-22,0,-213,-2147483648,-22,0,-210,-2147483648,
@@ -73,7 +79,7 @@
           226,227,228,229,230,231,-225,-2147483648,10,239,240,241,242,243,244,245,246,247,248,-225,-2147483648,
           10,256,257,258,259,260,261,262,263,264,265,-7286,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_14_2","path":"tilesets/ts_fondo2_14_2/ts_fondo2_14_2.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_14_1","depth":400,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_14_1","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_14_1","depth":500,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_14_1","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -3984,-2147483648,10,1,2,3,4,5,6,7,8,9,10,-225,-2147483648,10,18,19,20,21,22,23,24,25,26,27,-225,-2147483648,
           10,35,36,37,38,39,40,41,42,43,44,-225,-2147483648,10,52,53,54,55,56,57,58,59,60,61,-225,-2147483648,
           10,69,70,71,72,73,74,75,76,77,78,-225,-2147483648,10,86,87,88,89,90,91,92,93,94,95,-225,-2147483648,
@@ -84,7 +90,7 @@
           -225,-2147483648,10,222,223,224,225,226,227,228,229,230,231,-225,-2147483648,10,239,240,241,242,243,
           244,245,246,247,248,-225,-2147483648,10,256,257,258,259,260,261,262,263,264,265,-11046,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_14_1","path":"tilesets/ts_fondo2_14_1/ts_fondo2_14_1.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_14_0","depth":500,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_14_0","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_14_0","depth":600,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_14_0","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -224,-2147483648,10,1,2,3,4,5,6,7,8,9,10,-225,-2147483648,10,18,19,20,21,22,23,24,25,26,27,-225,-2147483648,
           10,35,36,37,38,39,40,41,42,43,44,-225,-2147483648,10,52,53,54,55,56,57,58,59,60,61,-225,-2147483648,
           10,69,70,71,72,73,74,75,76,77,78,-225,-2147483648,10,86,87,88,89,90,91,92,93,94,95,-225,-2147483648,
@@ -95,7 +101,7 @@
           -225,-2147483648,10,222,223,224,225,226,227,228,229,230,231,-225,-2147483648,10,239,240,241,242,243,
           244,245,246,247,248,-225,-2147483648,10,256,257,258,259,260,261,262,263,264,265,-14806,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_14_0","path":"tilesets/ts_fondo2_14_0/ts_fondo2_14_0.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_13_4","depth":600,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_13_4","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_13_4","depth":700,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_13_4","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -15248,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -109,7 +115,7 @@
           16,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,-219,-2147483648,16,239,240,241,242,
           243,244,245,246,247,248,249,250,251,252,253,254,-11,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_13_4","path":"tilesets/ts_fondo2_13_4/ts_fondo2_13_4.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_13_3","depth":700,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_13_3","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_13_3","depth":800,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_13_3","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -11488,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -124,7 +130,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-3536,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_13_3","path":"tilesets/ts_fondo2_13_3/ts_fondo2_13_3.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_13_2","depth":800,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_13_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_13_2","depth":900,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_13_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -7728,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -139,7 +145,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-7296,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_13_2","path":"tilesets/ts_fondo2_13_2/ts_fondo2_13_2.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_13_1","depth":900,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_13_1","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_13_1","depth":1000,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_13_1","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -3968,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -154,7 +160,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-11056,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_13_1","path":"tilesets/ts_fondo2_13_1/ts_fondo2_13_1.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_13_0","depth":1000,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_13_0","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_13_0","depth":1100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_13_0","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -208,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -169,7 +175,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-14816,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_13_0","path":"tilesets/ts_fondo2_13_0/ts_fondo2_13_0.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_12_4","depth":1100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_12_4","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_12_4","depth":1200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_12_4","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -15232,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -183,7 +189,7 @@
           16,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,-219,-2147483648,16,239,240,241,242,
           243,244,245,246,247,248,249,250,251,252,253,254,-27,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_12_4","path":"tilesets/ts_fondo2_12_4/ts_fondo2_12_4.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_12_3","depth":1200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_12_3","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_12_3","depth":1300,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_12_3","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -11472,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -198,7 +204,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-3552,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_12_3","path":"tilesets/ts_fondo2_12_3/ts_fondo2_12_3.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_12_2","depth":1300,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_12_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_12_2","depth":1400,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_12_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -7712,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -213,7 +219,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-7312,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_12_2","path":"tilesets/ts_fondo2_12_2/ts_fondo2_12_2.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_12_1","depth":1400,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_12_1","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_12_1","depth":1500,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_12_1","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -3952,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -228,7 +234,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-11072,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_12_1","path":"tilesets/ts_fondo2_12_1/ts_fondo2_12_1.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_12_0","depth":1500,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_12_0","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_12_0","depth":1600,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_12_0","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -192,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -243,7 +249,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-14832,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_12_0","path":"tilesets/ts_fondo2_12_0/ts_fondo2_12_0.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_11_4","depth":1600,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_11_4","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_11_4","depth":1700,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_11_4","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -15216,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -257,7 +263,7 @@
           16,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,-219,-2147483648,16,239,240,241,242,
           243,244,245,246,247,248,249,250,251,252,253,254,-43,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_11_4","path":"tilesets/ts_fondo2_11_4/ts_fondo2_11_4.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_11_3","depth":1700,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_11_3","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_11_3","depth":1800,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_11_3","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -11456,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -272,7 +278,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-3568,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_11_3","path":"tilesets/ts_fondo2_11_3/ts_fondo2_11_3.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_11_2","depth":1800,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_11_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_11_2","depth":1900,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_11_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -7696,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -287,7 +293,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-7328,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_11_2","path":"tilesets/ts_fondo2_11_2/ts_fondo2_11_2.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_11_1","depth":1900,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_11_1","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_11_1","depth":2000,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_11_1","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -3936,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -302,7 +308,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-11088,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_11_1","path":"tilesets/ts_fondo2_11_1/ts_fondo2_11_1.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_11_0","depth":2000,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_11_0","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_11_0","depth":2100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_11_0","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -176,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -317,7 +323,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-14848,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_11_0","path":"tilesets/ts_fondo2_11_0/ts_fondo2_11_0.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_10_4","depth":2100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_10_4","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_10_4","depth":2200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_10_4","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -15200,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -331,7 +337,7 @@
           16,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,-219,-2147483648,16,239,240,241,242,
           243,244,245,246,247,248,249,250,251,252,253,254,-59,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_10_4","path":"tilesets/ts_fondo2_10_4/ts_fondo2_10_4.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_10_3","depth":2200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_10_3","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_10_3","depth":2300,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_10_3","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -11440,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -346,7 +352,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-3584,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_10_3","path":"tilesets/ts_fondo2_10_3/ts_fondo2_10_3.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_10_2","depth":2300,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_10_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_10_2","depth":2400,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_10_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -7680,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -361,7 +367,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-7344,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_10_2","path":"tilesets/ts_fondo2_10_2/ts_fondo2_10_2.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_10_1","depth":2400,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_10_1","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_10_1","depth":2500,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_10_1","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -3920,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -376,7 +382,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-11104,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_10_1","path":"tilesets/ts_fondo2_10_1/ts_fondo2_10_1.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_10_0","depth":2500,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_10_0","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_10_0","depth":2600,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_10_0","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -160,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -391,7 +397,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-14864,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_10_0","path":"tilesets/ts_fondo2_10_0/ts_fondo2_10_0.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_9_4","depth":2600,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_9_4","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_9_4","depth":2700,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_9_4","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -15184,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -405,7 +411,7 @@
           16,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,-219,-2147483648,16,239,240,241,242,
           243,244,245,246,247,248,249,250,251,252,253,254,-75,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_9_4","path":"tilesets/ts_fondo2_9_4/ts_fondo2_9_4.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_9_3","depth":2700,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_9_3","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_9_3","depth":2800,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_9_3","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -11424,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -420,7 +426,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-3600,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_9_3","path":"tilesets/ts_fondo2_9_3/ts_fondo2_9_3.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_9_2","depth":2800,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_9_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_9_2","depth":2900,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_9_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -7664,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -435,7 +441,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-7360,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_9_2","path":"tilesets/ts_fondo2_9_2/ts_fondo2_9_2.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_9_1","depth":2900,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_9_1","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_9_1","depth":3000,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_9_1","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -3904,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -450,7 +456,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-11120,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_9_1","path":"tilesets/ts_fondo2_9_1/ts_fondo2_9_1.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_9_0","depth":3000,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_9_0","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_9_0","depth":3100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_9_0","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -144,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -465,7 +471,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-14880,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_9_0","path":"tilesets/ts_fondo2_9_0/ts_fondo2_9_0.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_8_4","depth":3100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_8_4","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_8_4","depth":3200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_8_4","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -15168,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -479,7 +485,7 @@
           16,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,-219,-2147483648,16,239,240,241,242,
           243,244,245,246,247,248,249,250,251,252,253,254,-91,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_8_4","path":"tilesets/ts_fondo2_8_4/ts_fondo2_8_4.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_8_3","depth":3200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_8_3","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_8_3","depth":3300,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_8_3","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -11408,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -494,7 +500,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-3616,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_8_3","path":"tilesets/ts_fondo2_8_3/ts_fondo2_8_3.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_8_2","depth":3300,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_8_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_8_2","depth":3400,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_8_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -7648,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -509,7 +515,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-7376,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_8_2","path":"tilesets/ts_fondo2_8_2/ts_fondo2_8_2.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_8_1","depth":3400,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_8_1","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_8_1","depth":3500,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_8_1","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -3888,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -524,7 +530,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-11136,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_8_1","path":"tilesets/ts_fondo2_8_1/ts_fondo2_8_1.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_8_0","depth":3500,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_8_0","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_8_0","depth":3600,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_8_0","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -128,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -539,7 +545,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-14896,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_8_0","path":"tilesets/ts_fondo2_8_0/ts_fondo2_8_0.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_7_4","depth":3600,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_7_4","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_7_4","depth":3700,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_7_4","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -15152,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -553,7 +559,7 @@
           16,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,-219,-2147483648,16,239,240,241,242,
           243,244,245,246,247,248,249,250,251,252,253,254,-107,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_7_4","path":"tilesets/ts_fondo2_7_4/ts_fondo2_7_4.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_7_3","depth":3700,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_7_3","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_7_3","depth":3800,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_7_3","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -11392,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -568,7 +574,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-3632,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_7_3","path":"tilesets/ts_fondo2_7_3/ts_fondo2_7_3.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_7_2","depth":3800,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_7_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_7_2","depth":3900,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_7_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -7632,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -583,7 +589,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-7392,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_7_2","path":"tilesets/ts_fondo2_7_2/ts_fondo2_7_2.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_7_1","depth":3900,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_7_1","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_7_1","depth":4000,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_7_1","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -3872,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -598,7 +604,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-11152,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_7_1","path":"tilesets/ts_fondo2_7_1/ts_fondo2_7_1.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_7_0","depth":4000,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_7_0","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_7_0","depth":4100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_7_0","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -112,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -613,7 +619,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-14912,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_7_0","path":"tilesets/ts_fondo2_7_0/ts_fondo2_7_0.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_6_4","depth":4100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_6_4","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_6_4","depth":4200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_6_4","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -15136,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -627,7 +633,7 @@
           16,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,-219,-2147483648,16,239,240,241,242,
           243,244,245,246,247,248,249,250,251,252,253,254,-123,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_6_4","path":"tilesets/ts_fondo2_6_4/ts_fondo2_6_4.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_6_3","depth":4200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_6_3","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_6_3","depth":4300,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_6_3","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -11376,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -642,7 +648,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-3648,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_6_3","path":"tilesets/ts_fondo2_6_3/ts_fondo2_6_3.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_6_2","depth":4300,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_6_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_6_2","depth":4400,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_6_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -7616,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -657,7 +663,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-7408,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_6_2","path":"tilesets/ts_fondo2_6_2/ts_fondo2_6_2.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_6_1","depth":4400,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_6_1","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_6_1","depth":4500,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_6_1","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -3856,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -672,7 +678,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-11168,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_6_1","path":"tilesets/ts_fondo2_6_1/ts_fondo2_6_1.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_6_0","depth":4500,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_6_0","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_6_0","depth":4600,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_6_0","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -96,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,25,
           26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,-2147483648,
           16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,75,76,77,78,
@@ -687,7 +693,7 @@
           247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,264,265,266,267,
           268,269,270,271,-14928,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_6_0","path":"tilesets/ts_fondo2_6_0/ts_fondo2_6_0.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_5_4","depth":4600,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_5_4","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_5_4","depth":4700,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_5_4","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -15120,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -701,7 +707,7 @@
           16,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,-219,-2147483648,16,239,240,241,242,
           243,244,245,246,247,248,249,250,251,252,253,254,-139,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_5_4","path":"tilesets/ts_fondo2_5_4/ts_fondo2_5_4.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_5_3","depth":4700,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_5_3","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_5_3","depth":4800,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_5_3","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -11360,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -716,7 +722,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-3664,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_5_3","path":"tilesets/ts_fondo2_5_3/ts_fondo2_5_3.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_5_2","depth":4800,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_5_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_5_2","depth":4900,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_5_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -7600,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -731,7 +737,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-7424,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_5_2","path":"tilesets/ts_fondo2_5_2/ts_fondo2_5_2.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_5_1","depth":4900,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_5_1","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_5_1","depth":5000,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_5_1","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -3840,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -746,7 +752,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-11184,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_5_1","path":"tilesets/ts_fondo2_5_1/ts_fondo2_5_1.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_5_0","depth":5000,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_5_0","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_5_0","depth":5100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_5_0","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -80,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,25,
           26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,-2147483648,
           16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,75,76,77,78,
@@ -761,7 +767,7 @@
           247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,264,265,266,267,
           268,269,270,271,-14944,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_5_0","path":"tilesets/ts_fondo2_5_0/ts_fondo2_5_0.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_4_4","depth":5100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_4_4","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_4_4","depth":5200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_4_4","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -15104,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -775,7 +781,7 @@
           16,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,-219,-2147483648,16,239,240,241,242,
           243,244,245,246,247,248,249,250,251,252,253,254,-155,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_4_4","path":"tilesets/ts_fondo2_4_4/ts_fondo2_4_4.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_4_3","depth":5200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_4_3","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_4_3","depth":5300,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_4_3","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -11344,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -790,7 +796,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-3680,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_4_3","path":"tilesets/ts_fondo2_4_3/ts_fondo2_4_3.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_4_2","depth":5300,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_4_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_4_2","depth":5400,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_4_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -7584,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -805,7 +811,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-7440,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_4_2","path":"tilesets/ts_fondo2_4_2/ts_fondo2_4_2.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_4_1","depth":5400,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_4_1","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_4_1","depth":5500,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_4_1","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -3824,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -820,7 +826,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-11200,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_4_1","path":"tilesets/ts_fondo2_4_1/ts_fondo2_4_1.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_4_0","depth":5500,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_4_0","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_4_0","depth":5600,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_4_0","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -64,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,25,
           26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,-2147483648,
           16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,75,76,77,78,
@@ -835,7 +841,7 @@
           247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,264,265,266,267,
           268,269,270,271,-14960,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_4_0","path":"tilesets/ts_fondo2_4_0/ts_fondo2_4_0.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_3_4","depth":5600,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_3_4","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_3_4","depth":5700,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_3_4","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -15088,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -849,7 +855,7 @@
           16,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,-219,-2147483648,16,239,240,241,242,
           243,244,245,246,247,248,249,250,251,252,253,254,-171,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_3_4","path":"tilesets/ts_fondo2_3_4/ts_fondo2_3_4.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_3_3","depth":5700,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_3_3","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_3_3","depth":5800,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_3_3","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -11328,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -864,7 +870,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-3696,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_3_3","path":"tilesets/ts_fondo2_3_3/ts_fondo2_3_3.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_3_2","depth":5800,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_3_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_3_2","depth":5900,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_3_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -7568,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -879,7 +885,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-7456,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_3_2","path":"tilesets/ts_fondo2_3_2/ts_fondo2_3_2.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_3_1","depth":5900,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_3_1","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_3_1","depth":6000,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_3_1","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -3808,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -894,7 +900,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-11216,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_3_1","path":"tilesets/ts_fondo2_3_1/ts_fondo2_3_1.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_3_0","depth":6000,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_3_0","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_3_0","depth":6100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_3_0","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -48,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,25,
           26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,-2147483648,
           16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,75,76,77,78,
@@ -909,7 +915,7 @@
           247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,264,265,266,267,
           268,269,270,271,-14976,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_3_0","path":"tilesets/ts_fondo2_3_0/ts_fondo2_3_0.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_2_4","depth":6100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_2_4","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_2_4","depth":6200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_2_4","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -15072,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -923,7 +929,7 @@
           16,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,-219,-2147483648,16,239,240,241,242,
           243,244,245,246,247,248,249,250,251,252,253,254,-187,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_2_4","path":"tilesets/ts_fondo2_2_4/ts_fondo2_2_4.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_2_3","depth":6200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_2_3","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_2_3","depth":6300,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_2_3","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -11312,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -938,7 +944,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-3712,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_2_3","path":"tilesets/ts_fondo2_2_3/ts_fondo2_2_3.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_2_2","depth":6300,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_2_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_2_2","depth":6400,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_2_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -7552,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -953,7 +959,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-7472,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_2_2","path":"tilesets/ts_fondo2_2_2/ts_fondo2_2_2.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_2_1","depth":6400,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_2_1","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_2_1","depth":6500,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_2_1","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -3792,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -968,7 +974,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-11232,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_2_1","path":"tilesets/ts_fondo2_2_1/ts_fondo2_2_1.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_2_0","depth":6500,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_2_0","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_2_0","depth":6600,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_2_0","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -32,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,25,
           26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,-2147483648,
           16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,75,76,77,78,
@@ -983,7 +989,7 @@
           247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,264,265,266,267,
           268,269,270,271,-14992,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_2_0","path":"tilesets/ts_fondo2_2_0/ts_fondo2_2_0.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_1_4","depth":6600,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_1_4","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_1_4","depth":6700,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_1_4","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -15056,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -997,7 +1003,7 @@
           16,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,-219,-2147483648,16,239,240,241,242,
           243,244,245,246,247,248,249,250,251,252,253,254,-203,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_1_4","path":"tilesets/ts_fondo2_1_4/ts_fondo2_1_4.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_1_3","depth":6700,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_1_3","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_1_3","depth":6800,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_1_3","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -11296,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -1012,7 +1018,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-3728,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_1_3","path":"tilesets/ts_fondo2_1_3/ts_fondo2_1_3.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_1_2","depth":6800,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_1_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_1_2","depth":6900,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_1_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -7536,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -1027,7 +1033,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-7488,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_1_2","path":"tilesets/ts_fondo2_1_2/ts_fondo2_1_2.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_1_1","depth":6900,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_1_1","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_1_1","depth":7000,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_1_1","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -3776,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -1042,7 +1048,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-11248,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_1_1","path":"tilesets/ts_fondo2_1_1/ts_fondo2_1_1.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_1_0","depth":7000,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_1_0","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_1_0","depth":7100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_1_0","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -16,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,25,
           26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,-2147483648,
           16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,75,76,77,78,
@@ -1057,7 +1063,7 @@
           247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,264,265,266,267,
           268,269,270,271,-15008,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_1_0","path":"tilesets/ts_fondo2_1_0/ts_fondo2_1_0.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_0_4","depth":7100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_0_4","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_0_4","depth":7200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_0_4","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -15040,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -1071,7 +1077,7 @@
           16,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,-219,-2147483648,16,239,240,241,242,
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_0_4","path":"tilesets/ts_fondo2_0_4/ts_fondo2_0_4.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_0_3","depth":7200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_0_3","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_0_3","depth":7300,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_0_3","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -11280,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -1086,7 +1092,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-3744,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_0_3","path":"tilesets/ts_fondo2_0_3/ts_fondo2_0_3.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_0_2","depth":7300,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_0_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_0_2","depth":7400,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_0_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -7520,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -1101,7 +1107,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-7504,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_0_2","path":"tilesets/ts_fondo2_0_2/ts_fondo2_0_2.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_0_1","depth":7400,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_0_1","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_0_1","depth":7500,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_0_1","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           -3760,-2147483648,16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,
           25,26,27,28,29,30,31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,
           -2147483648,16,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,
@@ -1116,7 +1122,7 @@
           243,244,245,246,247,248,249,250,251,252,253,254,-219,-2147483648,16,256,257,258,259,260,261,262,263,
           264,265,266,267,268,269,270,271,-11264,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_fondo2_0_1","path":"tilesets/ts_fondo2_0_1/ts_fondo2_0_1.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_0_0","depth":7500,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_0_0","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_0_0","depth":7600,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_0_0","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":79,"SerialiseWidth":235,"TileCompressedData":[
           16,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,-219,-2147483648,16,18,19,20,21,22,23,24,25,26,27,28,29,30,
           31,32,33,-219,-2147483648,16,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,-219,-2147483648,16,52,
           53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,-219,-2147483648,16,69,70,71,72,73,74,75,76,77,78,79,80,

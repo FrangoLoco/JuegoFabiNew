@@ -31,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_guia_idle",
-    "path":"sprites/spr_guia_idle/spr_guia_idle.yy",
+    "name":"spr_guia_idle_izq",
+    "path":"sprites/spr_guia_idle_izq/spr_guia_idle_izq.yy",
   },
   "spriteMaskId":null,
   "visible":true,

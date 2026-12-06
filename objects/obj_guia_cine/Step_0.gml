@@ -1,5 +1,4 @@
 if (global.sorpresa_player && !animacion_terminada) {
-    image_xscale = -1; 
     sprite_index = spr_guia_revelacion; 
     image_speed = 0.2; 
     image_index = 0;   

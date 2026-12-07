@@ -732,9 +732,9 @@
     {"roomId":{"name":"rm_01","path":"rooms/rm_01/rm_01.yy",},},
     {"roomId":{"name":"rm_02","path":"rooms/rm_02/rm_02.yy",},},
     {"roomId":{"name":"rm_03","path":"rooms/rm_03/rm_03.yy",},},
-    {"roomId":{"name":"rm_debug","path":"rooms/rm_debug/rm_debug.yy",},},
     {"roomId":{"name":"rm_04","path":"rooms/rm_04/rm_04.yy",},},
     {"roomId":{"name":"rm_cinematica_3","path":"rooms/rm_cinematica_3/rm_cinematica_3.yy",},},
+    {"roomId":{"name":"rm_debug","path":"rooms/rm_debug/rm_debug.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[

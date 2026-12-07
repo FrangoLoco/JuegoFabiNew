@@ -2,7 +2,7 @@
 
 // Con el juego en pausa no se lee nada (el menú de pausa se maneja tocando sus botones)
 // Durante un diálogo tampoco: se ocultan y tocar cualquier parte de la pantalla avanza el texto
-if (esta_en_pausa() || instance_exists(obj_dialogo))
+if (esta_en_pausa() || instance_exists(obj_dialogo) || instance_exists(obj_tienda))
 {
     reiniciar_toques();
     for (var i = 0; i < array_length(botones); i++) botones[i].presionado = false;

@@ -6,7 +6,18 @@ if (saliendo) exit;
 fundido = max(fundido - 0.06, 0);
 
 // Atajo escondido para probar el juego: F12 lleva a la sala de pruebas (ver obj_debug)
-if (keyboard_check_pressed(vk_f12))
+// En celular: 5 toques seguidos en la esquina de arriba a la izquierda
+var toques_esquina = toques_nuevos();
+for (var t = 0; t < array_length(toques_esquina); t++)
+{
+    if (toques_esquina[t][0] < 300 * escala_menu() && toques_esquina[t][1] < 300 * escala_menu())
+    {
+        if (current_time - ultimo_toque_debug > 800) toques_debug = 0; // Muy separados: vuelve a empezar
+        toques_debug += 1;
+        ultimo_toque_debug = current_time;
+    }
+}
+if (keyboard_check_pressed(vk_f12) || toques_debug >= 5)
 {
     saliendo = true;
     audio_sound_gain(musica, 0, 600);

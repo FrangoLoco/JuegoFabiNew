@@ -3,6 +3,7 @@ global.sala_anterior = -1;       // Sala de la que se viene (la guarda obj_trans
 global.tutoriales_vistos = {};   // Avisos de tutorial que ya se mostraron (ver mostrar_tutorial)
 global.tutoriales_cola = [];     // Avisos esperando su turno para salir en pantalla (los dibuja obj_hud)
 global.tabla_usada = false;      // La guía solo explica la tabla la primera vez
+global.comerciante_presentado = false; // El comerciante solo se presenta la primera vez
 
 // Sacude la cámara. La intensidad es en píxeles y se va apagando sola (ver End Step de obj_player)
 function sacudir_camara(_intensidad)
@@ -89,4 +90,36 @@ function mostrar_tutorial(_clave, _texto_teclado, _texto_celular)
     if (variable_struct_exists(global.tutoriales_vistos, _clave)) return;
     global.tutoriales_vistos[$ _clave] = true;
     array_push(global.tutoriales_cola, es_movil() ? _texto_celular : _texto_teclado);
+}
+
+// Partes del jefe (pie y manos): reciben los golpes del jugador como los enemigos, pero el daño se le pasa a obj_jefe
+// Se usa como su recibir_golpe: recibir_golpe = method(id, golpe_a_parte_del_jefe);
+function golpe_a_parte_del_jefe(_cantidad, _direccion)
+{
+    destello = 8;
+    escala_x = 1.15;
+    escala_y = 0.9;
+    var _centro_y = (bbox_top + bbox_bottom) / 2;
+    crear_particulas(x, _centro_y, 6, color_jugo, 22);
+    sacudir_camara(10);
+
+    var _marca = instance_create_depth(x + random_range(-150, 150), _centro_y, -1000, obj_texto_flotante);
+    _marca.texto = string(_cantidad);
+    _marca.color = make_color_rgb(255, 70, 70);
+    _marca.escala = 1.8;
+    _marca.vel_x = random_range(-2, 2);
+    _marca.duracion = 40;
+
+    with (obj_jefe) recibir_danio(_cantidad);
+}
+
+// Dibuja un "!" grande de aviso (en el mundo, no en la GUI)
+function dibujar_exclamacion(_x, _y, _escala, _color)
+{
+    draw_set_font(fnt_debug);
+    draw_set_halign(fa_center);
+    draw_set_valign(fa_middle);
+    dibujar_texto_contorno(_x, _y, "!", _escala, _color, 8);
+    draw_set_halign(fa_left);
+    draw_set_valign(fa_top);
 }

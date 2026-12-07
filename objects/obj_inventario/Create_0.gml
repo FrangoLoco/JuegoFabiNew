@@ -89,11 +89,13 @@ descripcion_item = function(_spr)
     switch (_spr)
     {
         case spr_hongo: return "Cura 20 de vida";
+        case spr_pocion: return "Cura 50 de vida";
     }
     return "No se puede usar";
 }
 
 // Función para añadir objetos: se apila con uno igual o va al primer espacio vacío
+// Devuelve false si no cupo (inventario lleno)
 agregar_item = function(_spr, _nombre) {
     mostrar_tutorial("inventario", "Abre el inventario con C", "Toca el boton de inventario para ver lo que juntaste");
     var _vacio = -1;
@@ -105,17 +107,26 @@ agregar_item = function(_spr, _nombre) {
         }
         else if (_item.spr == _spr) {
             _item.cantidad += 1;
-            return;
+            return true;
         }
     }
 
-    if (_vacio != -1) {
-        inventario_items[_vacio] = {
-            spr: _spr,
-            nombre: _nombre,
-            cantidad: 1
-        };
-    }
+    if (_vacio == -1) return false;
+    inventario_items[_vacio] = {
+        spr: _spr,
+        nombre: _nombre,
+        cantidad: 1
+    };
+    return true;
+}
+
+// Quita uno del espacio indicado (lo usa la tienda al vender)
+quitar_uno = function(_indice) {
+    var _item = inventario_items[_indice];
+    if (_item == undefined) return;
+    _item.cantidad -= 1;
+    if (_item.cantidad <= 0) inventario_items[_indice] = undefined;
+    escala_slots[_indice] = 1.35;
 }
 
 // Usa el objeto del espacio indicado (0 a 8). Devuelve qué pasó para mostrar el mensaje
@@ -127,6 +138,10 @@ usar_item = function(_indice) {
     {
         case spr_hongo:
             if (!instance_exists(obj_player) || !obj_player.curar(20)) return "vida_llena";
+            break;
+
+        case spr_pocion:
+            if (!instance_exists(obj_player) || !obj_player.curar(50)) return "vida_llena";
             break;
 
         default:
@@ -144,6 +159,14 @@ usar_item = function(_indice) {
 intentar_usar_slot = function(_indice)
 {
     slot_seleccionado = _indice;
+
+    // Con la tienda abierta, elegir un espacio es para venderlo (ver obj_tienda)
+    if (instance_exists(obj_tienda))
+    {
+        obj_tienda.pedir_venta(_indice);
+        return;
+    }
+
     var resultado = usar_item(_indice);
 
     switch (resultado)

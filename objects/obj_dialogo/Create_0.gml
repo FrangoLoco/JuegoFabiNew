@@ -3,6 +3,23 @@
 lineas = [];
 sala_al_terminar = -1; // Si no es -1, al cerrar la última línea se va a esa sala con fundido
 
+// Una línea puede ser una pregunta: { texto, cara, opciones: ["SI", "NO"] }. Al elegir se cierra el diálogo
+// y se llama al_elegir(indice de la opción). Usen method(id, function(_opcion) {...}) para que la función
+// se ejecute en el objeto que hizo la pregunta
+al_elegir = undefined;
+opcion_elegida = 0;
+mouse_anterior_x = device_mouse_x_to_gui(0);
+mouse_anterior_y = device_mouse_y_to_gui(0);
+
+// Botones de las opciones: en un renglón, abajo del texto dentro de la burbuja
+rect_opcion = function(_i, _total)
+{
+    var e = display_get_gui_width() / 3840;
+    var cx = texto_x + (380 + _i * 720) * e;
+    var cy = burbuja_y + 260 * e;
+    return [cx - 300 * e, cy - 80 * e, cx + 300 * e, cy + 80 * e];
+}
+
 indice_linea = 0;
 caracteres_mostrados = 0;
 velocidad_texto = 1.5;

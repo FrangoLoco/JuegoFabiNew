@@ -9,9 +9,18 @@ for (var i = 0; i < array_length(acciones); i++)
     if (acciones[i].tecla != -1 && keyboard_check_pressed(acciones[i].tecla)) ejecutar(acciones[i].id);
 }
 
-// Clic o toque en el panel
-if (!panel_visible) exit;
+// Clic o toque en el panel. Tocar el encabezado lo oculta o lo muestra
 var toques = toques_nuevos();
+var re = rect_encabezado();
+for (var t = 0; t < array_length(toques); t++)
+{
+    if (point_in_rectangle(toques[t][0], toques[t][1], re[0], re[1], re[2], re[3]))
+    {
+        panel_visible = !panel_visible;
+        exit;
+    }
+}
+if (!panel_visible) exit;
 for (var t = 0; t < array_length(toques); t++)
 {
     for (var i = 0; i < array_length(acciones); i++)

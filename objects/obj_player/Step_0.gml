@@ -1,8 +1,8 @@
-// Durante el fundido entre salas el jugador se queda quieto
-if (instance_exists(obj_transicion)) exit;
+// Durante el fundido entre salas el jugador se queda quieto. Muerto, también (ver morir)
+if (instance_exists(obj_transicion) || muerto) exit;
 
-// Durante un diálogo también (Z, espacio y el clic avanzan el texto)
-if (instance_exists(obj_dialogo))
+// Durante un diálogo o con la tienda abierta también (Z, espacio y el clic avanzan el texto o compran)
+if (instance_exists(obj_dialogo) || instance_exists(obj_tienda))
 {
     audio_stop_sound(snd_pasos);
     sprite_index = spr_player_idle;
@@ -85,8 +85,10 @@ else
     }
     x += hsp;
 
-    // Salir por la izquierda de rm_02 regresa a rm_01. En las demás orillas no se puede salir de la sala
+    // Salidas por las orillas: la izquierda de rm_02 regresa a rm_01 y la derecha de rm_03 lleva a la cinemática del jefe
+    // En las demás orillas no se puede salir de la sala
     if (room == rm_02 && x < 0) ir_a_sala(rm_01);
+    if (room == rm_03 && x > room_width) ir_a_sala(rm_cinematica_3);
     x = clamp(x, 0, room_width);
 
     if (place_meeting(x, y + vsp, obj_colision))

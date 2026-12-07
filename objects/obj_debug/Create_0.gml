@@ -29,12 +29,18 @@ acciones = [
     { tecla: vk_f11, nombre: "Ver colisiones",        id: "hitboxes" },
     { tecla: vk_f12, nombre: "Matar enemigos",        id: "matar" },
     { tecla: -1,     nombre: "+10 monedas",           id: "monedas" },
+    { tecla: -1,     nombre: "Abrir tienda",          id: "tienda" },
+    { tecla: -1,     nombre: "Morir (game over)",     id: "morir" },
+    { tecla: -1,     nombre: "Quitar 100 al jefe",    id: "danio_jefe" },
     { tecla: -1,     nombre: "Reiniciar tutoriales",  id: "tutoriales" },
     { tecla: -1,     nombre: "Reiniciar sala",        id: "reiniciar" },
     { tecla: -1,     nombre: "Ir a sala debug",       id: "ir_debug" },
     { tecla: -1,     nombre: "Ir a rm_01",            id: "ir_01" },
     { tecla: -1,     nombre: "Ir a rm_02",            id: "ir_02" },
     { tecla: -1,     nombre: "Ir a rm_03",            id: "ir_03" },
+    { tecla: -1,     nombre: "Ir a cinematica jefe",  id: "ir_cine_jefe" },
+    { tecla: -1,     nombre: "Ir a rm_04 (jefe)",     id: "ir_04" },
+    { tecla: -1,     nombre: "Ir a cinematica final", id: "ir_final" },
     { tecla: -1,     nombre: "Ir a la cinematica",    id: "ir_cinematica" },
     { tecla: -1,     nombre: "Ir al menu",            id: "ir_menu" },
 ];
@@ -120,11 +126,24 @@ ejecutar = function(_id)
 
         case "monedas": global.monedas += 10; break;
 
+        case "tienda":
+            if (!instance_exists(obj_tienda) && !instance_exists(obj_dialogo) && instance_exists(obj_inventario))
+                instance_create_depth(0, 0, -9700, obj_tienda);
+            break;
+
+        case "morir":
+            modo_dios = false;
+            with (obj_player) { invulnerable = false; recibir_danio(vida, 60); }
+            break;
+
+        case "danio_jefe": with (obj_jefe) recibir_danio(100); break;
+
         case "tutoriales":
             global.tutoriales_vistos = {};
             global.tutoriales_cola = [];
             global.tabla_usada = false;
-            avisar("Tutoriales y tabla reiniciados");
+            global.comerciante_presentado = false;
+            avisar("Tutoriales, tabla y comerciante reiniciados");
             break;
 
         case "reiniciar":     reiniciar_nivel(); break;
@@ -132,22 +151,48 @@ ejecutar = function(_id)
         case "ir_01":         ir_a_sala(rm_01); break;
         case "ir_02":         ir_a_sala(rm_02); break;
         case "ir_03":         ir_a_sala(rm_03); break;
+        case "ir_cine_jefe":  ir_a_sala(rm_cinematica_3); break;
+        case "ir_04":         ir_a_sala(rm_04); break;
+        case "ir_final":      ir_a_sala(rm_cinematica_final); break;
         case "ir_cinematica": ir_a_sala(rm_cinematica_1); break;
         case "ir_menu":       ir_a_sala(rm_menu); break;
     }
 }
 
 // Posición del panel en la GUI: a la derecha, debajo de las monedas
+// En celular va en medio, para no quedar encima de los botones de ataque y salto
 escala = function() { return display_get_gui_width() / 3840; }
-alto_renglon = 58;
 panel_ancho = 820;
 panel_y = 520;   // Arriba del panel (los primeros renglones son de información)
 renglones_info = 4;
 
+// Alto de cada renglón: se achica si la pantalla es más ancha que 16:9 (celulares) para que quepa todo
+alto_renglon = function()
+{
+    var alto_lienzo = display_get_gui_height() / escala();
+    var renglones = renglones_info + 1 + array_length(acciones);
+    return clamp((alto_lienzo - panel_y - 40) / renglones, 30, 50);
+}
+
+panel_x2 = function()
+{
+    var e = escala();
+    if (es_movil()) return display_get_gui_width() / 2 + panel_ancho / 2 * e;
+    return display_get_gui_width() - 60 * e;
+}
+
 rect_accion = function(_i)
 {
     var e = escala();
-    var x2 = display_get_gui_width() - 60 * e;
-    var y1 = (panel_y + (renglones_info + 1 + _i) * alto_renglon) * e;
-    return [x2 - panel_ancho * e, y1, x2, y1 + alto_renglon * e];
+    var x2 = panel_x2();
+    var y1 = (panel_y + (renglones_info + 1 + _i) * alto_renglon()) * e;
+    return [x2 - panel_ancho * e, y1, x2, y1 + alto_renglon() * e];
+}
+
+// Encabezado del panel: tocarlo lo oculta o lo muestra (en celular no hay F1)
+rect_encabezado = function()
+{
+    var e = escala();
+    var x2 = panel_x2();
+    return [x2 - panel_ancho * e, (panel_y - 20) * e, x2, (panel_y + alto_renglon()) * e];
 }

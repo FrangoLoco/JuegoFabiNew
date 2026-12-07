@@ -48,9 +48,43 @@ if (voz_actual == -1 && hablando && variable_struct_exists(linea_actual, "voz"))
     tocar_silaba(linea_actual.voz);
 }
 
-// 4. Avanzar: teclado, clic o toque en cualquier parte de la pantalla
+// 4. Pregunta con opciones (por ejemplo "¿Comerciar?"): al terminar de escribirse se elige una con
+// flechas/A/D + Z/Enter, o tocándola. No se avanza tocando en otro lado
+var toques = toques_nuevos();
+if (!escribiendo && variable_struct_exists(linea_actual, "opciones")) {
+    var total = array_length(linea_actual.opciones);
+    if (keyboard_check_pressed(vk_left) || keyboard_check_pressed(ord("A")) || keyboard_check_pressed(vk_up) || keyboard_check_pressed(ord("W")))
+        opcion_elegida = (opcion_elegida - 1 + total) mod total;
+    if (keyboard_check_pressed(vk_right) || keyboard_check_pressed(ord("D")) || keyboard_check_pressed(vk_down) || keyboard_check_pressed(ord("S")))
+        opcion_elegida = (opcion_elegida + 1) mod total;
+
+    var elegida = -1;
+    if (keyboard_check_pressed(vk_space) || keyboard_check_pressed(ord("Z")) || keyboard_check_pressed(vk_enter)) elegida = opcion_elegida;
+
+    var mx = device_mouse_x_to_gui(0);
+    var my = device_mouse_y_to_gui(0);
+    for (var i = 0; i < total; i++) {
+        var r = rect_opcion(i, total);
+        if (point_in_rectangle(mx, my, r[0], r[1], r[2], r[3]) && (mx != mouse_anterior_x || my != mouse_anterior_y)) opcion_elegida = i;
+        for (var t = 0; t < array_length(toques); t++) {
+            if (point_in_rectangle(toques[t][0], toques[t][1], r[0], r[1], r[2], r[3])) elegida = i;
+        }
+    }
+    mouse_anterior_x = mx;
+    mouse_anterior_y = my;
+
+    if (elegida != -1) {
+        // Primero se cierra el diálogo, así quien responde puede abrir otro (o la tienda) sin que choquen
+        var responder = al_elegir;
+        instance_destroy();
+        if (is_callable(responder)) responder(elegida);
+    }
+    exit;
+}
+
+// 5. Avanzar: teclado, clic o toque en cualquier parte de la pantalla
 var avanzar = keyboard_check_pressed(vk_space) || keyboard_check_pressed(ord("Z")) || keyboard_check_pressed(vk_enter)
-    || array_length(toques_nuevos()) > 0;
+    || array_length(toques) > 0;
 
 if (avanzar) {
     if (escribiendo) {
@@ -64,7 +98,7 @@ if (avanzar) {
         tiempo_letra = 0;
         tiempo_anim_cara = 0;
         pausa_letra = 0;
-
+        opcion_elegida = 0;
 
         if (indice_linea >= array_length(lineas)) {
             if (sala_al_terminar != -1) ir_a_sala(sala_al_terminar);

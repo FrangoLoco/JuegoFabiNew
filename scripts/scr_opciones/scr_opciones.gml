@@ -32,7 +32,7 @@ function aplicar_opciones()
 {
     // Sonidos de las carpetas Sonidos/Musica y Sonidos/Efectos. Si agregan sonidos nuevos, agréguenlos aquí
     var musica = [snd_fondo, snd_bosque, snd_combate];
-    var efectos = [snd_cuchillo, snd_pasos, snd_salto, snd_correr];
+    var efectos = [snd_cuchillo, snd_pasos, snd_salto, snd_correr, snd_voz_guia, snd_exclamacion];
 
     for (var i = 0; i < array_length(musica); i++) audio_sound_gain(musica[i], global.volumen_musica, 0);
     for (var i = 0; i < array_length(efectos); i++) audio_sound_gain(efectos[i], global.volumen_efectos, 0);

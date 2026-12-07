@@ -54,7 +54,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.1.1.34",
+    "IDEVersion":"2026.1.0.27",
   },
   "name":"BACK TO HOME",
   "resources":[
@@ -90,11 +90,13 @@
     {"id":{"name":"obj_semilla","path":"objects/obj_semilla/obj_semilla.yy",},},
     {"id":{"name":"obj_sonido_fondo","path":"objects/obj_sonido_fondo/obj_sonido_fondo.yy",},},
     {"id":{"name":"obj_tabla","path":"objects/obj_tabla/obj_tabla.yy",},},
+    {"id":{"name":"obj_debug","path":"objects/obj_debug/obj_debug.yy",},},
     {"id":{"name":"obj_texto_flotante","path":"objects/obj_texto_flotante/obj_texto_flotante.yy",},},
     {"id":{"name":"obj_transicion","path":"objects/obj_transicion/obj_transicion.yy",},},
     {"id":{"name":"rm_01","path":"rooms/rm_01/rm_01.yy",},},
     {"id":{"name":"rm_02","path":"rooms/rm_02/rm_02.yy",},},
     {"id":{"name":"rm_03","path":"rooms/rm_03/rm_03.yy",},},
+    {"id":{"name":"rm_debug","path":"rooms/rm_debug/rm_debug.yy",},},
     {"id":{"name":"rm_cinematica_1","path":"rooms/rm_cinematica_1/rm_cinematica_1.yy",},},
     {"id":{"name":"rm_cinematica_2","path":"rooms/rm_cinematica_2/rm_cinematica_2.yy",},},
     {"id":{"name":"rm_menu","path":"rooms/rm_menu/rm_menu.yy",},},
@@ -680,11 +682,13 @@
     {"roomId":{"name":"rm_01","path":"rooms/rm_01/rm_01.yy",},},
     {"roomId":{"name":"rm_02","path":"rooms/rm_02/rm_02.yy",},},
     {"roomId":{"name":"rm_03","path":"rooms/rm_03/rm_03.yy",},},
+    {"roomId":{"name":"rm_debug","path":"rooms/rm_debug/rm_debug.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
     {"$GMTextureGroup":"","%Name":"Default","autocrop":true,"border":2,"compressFormat":"bz2","customOptions":"","directory":"","groupParent":null,"isScaled":true,"loadType":"default","mipsToGenerate":0,"name":"Default","resourceType":"GMTextureGroup","resourceVersion":"2.0","targets":-1,},
     {"$GMTextureGroup":"","%Name":"tg_fondo1","autocrop":false,"border":2,"compressFormat":"qoi","customOptions":"","directory":"","groupParent":null,"isScaled":false,"loadType":"dynamicpages","mipsToGenerate":0,"name":"tg_fondo1","resourceType":"GMTextureGroup","resourceVersion":"2.0","targets":-1,},
     {"$GMTextureGroup":"","%Name":"tg_fondo2","autocrop":false,"border":2,"compressFormat":"qoi","customOptions":"","directory":"","groupParent":null,"isScaled":false,"loadType":"dynamicpages","mipsToGenerate":0,"name":"tg_fondo2","resourceType":"GMTextureGroup","resourceVersion":"2.0","targets":-1,},
+    {"$GMTextureGroup":"","%Name":"tg_cinematica","autocrop":false,"border":2,"compressFormat":"qoi","customOptions":"","directory":"","groupParent":null,"isScaled":true,"loadType":"dynamicpages","mipsToGenerate":0,"name":"tg_cinematica","resourceType":"GMTextureGroup","resourceVersion":"2.0","targets":-1,},
   ],
 }

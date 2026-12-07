@@ -1,3 +1,9 @@
+// Se ejecuta una vez al abrir el juego
+global.sala_anterior = -1;       // Sala de la que se viene (la guarda obj_transicion). El jugador aparece junto a la entrada que lleva a ella
+global.tutoriales_vistos = {};   // Avisos de tutorial que ya se mostraron (ver mostrar_tutorial)
+global.tutoriales_cola = [];     // Avisos esperando su turno para salir en pantalla (los dibuja obj_hud)
+global.tabla_usada = false;      // La guía solo explica la tabla la primera vez
+
 // Sacude la cámara. La intensidad es en píxeles y se va apagando sola (ver End Step de obj_player)
 function sacudir_camara(_intensidad)
 {
@@ -43,6 +49,7 @@ function grupo_fondos(_sala)
 {
     if (_sala == rm_01) return "tg_fondo1";
     if (_sala == rm_02) return "tg_fondo2";
+    if (_sala == rm_cinematica_1 || _sala == rm_cinematica_2) return "tg_cinematica";
     return "";
 }
 
@@ -60,7 +67,7 @@ function cargar_fondos(_sala)
 // Saca de la memoria los fondos de todas las salas menos la indicada (son muy pesados para tener dos a la vez)
 function liberar_fondos_excepto(_sala)
 {
-    var _grupos = ["tg_fondo1", "tg_fondo2"];
+    var _grupos = ["tg_fondo1", "tg_fondo2", "tg_cinematica"];
     for (var i = 0; i < array_length(_grupos); i++)
     {
         if (_grupos[i] != grupo_fondos(_sala) && texturegroup_get_status(_grupos[i]) != texturegroup_status_unloaded)
@@ -73,4 +80,13 @@ function avisar_combate(_duracion)
 {
     if (!variable_global_exists("combate")) global.combate = 0;
     global.combate = max(global.combate, _duracion);
+}
+
+// Muestra un aviso de tutorial arriba de la pantalla, solo la primera vez en todo el juego
+// _clave: nombre corto para recordar que ya salió. Si ya hay otro aviso en pantalla, espera su turno
+function mostrar_tutorial(_clave, _texto_teclado, _texto_celular)
+{
+    if (variable_struct_exists(global.tutoriales_vistos, _clave)) return;
+    global.tutoriales_vistos[$ _clave] = true;
+    array_push(global.tutoriales_cola, es_movil() ? _texto_celular : _texto_teclado);
 }

@@ -1,3 +1,16 @@
+// Emboscada: escondido no se ve. Mientras avisa y cae, su sombra en el suelo marca dónde va a caer
+if (emboscada == "esperando") exit;
+if (emboscada == "aviso" || emboscada == "cayendo")
+{
+    var tam = clamp(1 - (y_suelo_emboscada - y) / 2500, 0.3, 1); // Crece mientras se acerca
+    if (emboscada == "aviso") tam *= 1 - temporizador_emboscada / tiempo_aviso;
+    draw_set_color(c_black);
+    draw_set_alpha(0.2 + 0.4 * tam);
+    draw_ellipse(x - 220 * tam, y_suelo_emboscada - 35 * tam, x + 220 * tam, y_suelo_emboscada + 35 * tam, false);
+    draw_set_alpha(1);
+    if (emboscada == "aviso") exit;
+}
+
 // Dibujo del enemigo con estirar/aplastar y temblor
 var dibujo_x = x;
 var dibujo_y = y;

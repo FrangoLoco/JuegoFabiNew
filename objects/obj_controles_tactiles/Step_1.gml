@@ -1,7 +1,8 @@
 // Begin Step: se leen los toques antes de que obj_player y obj_pausa lean los controles en su Step
 
 // Con el juego en pausa no se lee nada (el menú de pausa se maneja tocando sus botones)
-if (esta_en_pausa())
+// Durante un diálogo tampoco: se ocultan y tocar cualquier parte de la pantalla avanza el texto
+if (esta_en_pausa() || instance_exists(obj_dialogo))
 {
     reiniciar_toques();
     for (var i = 0; i < array_length(botones); i++) botones[i].presionado = false;
@@ -44,7 +45,17 @@ for (var i = 0; i < array_length(botones); i++)
 global.toque_izquierda = boton_izquierda.presionado;
 global.toque_derecha = boton_derecha.presionado;
 global.toque_ataque = boton_ataque.recien;
-global.toque_ataque_bajo = boton_ataque_bajo.recien;
+// En una escalera el botón de ataque bajo se vuelve flecha para bajar (ahí no se puede atacar)
+if (en_escalera())
+{
+    global.toque_ataque_bajo = false;
+    global.toque_abajo = boton_ataque_bajo.presionado;
+}
+else
+{
+    global.toque_ataque_bajo = boton_ataque_bajo.recien;
+    global.toque_abajo = false;
+}
 global.toque_salto = boton_salto.recien;
 global.toque_arriba = boton_salto.presionado; // Mantener el salto sube escaleras
 global.toque_pausa = boton_pausa.recien;

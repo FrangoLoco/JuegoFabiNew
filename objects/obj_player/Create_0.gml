@@ -137,4 +137,8 @@ curar = function(cantidad)
 
 // Indica si el jugador está actualmente en una escalera
 en_escalera = false;
-en_suelo = false; 
+en_suelo = false;
+
+// Último lugar donde pisó suelo (ver la red de seguridad en el Step)
+ultimo_suelo_x = x;
+ultimo_suelo_y = y;

@@ -3,3 +3,8 @@
 monedas_hud = global.monedas;
 escala_monedas = 1;
 temporizador_monedas = 0;
+
+// Aviso de tutorial en pantalla (salen de global.tutoriales_cola, ver mostrar_tutorial)
+tutorial_texto = "";
+tutorial_tiempo = 0;
+tutorial_duracion = 240; // 4 segundos cada uno

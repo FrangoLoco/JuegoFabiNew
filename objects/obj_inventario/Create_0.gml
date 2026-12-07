@@ -95,6 +95,7 @@ descripcion_item = function(_spr)
 
 // Función para añadir objetos: se apila con uno igual o va al primer espacio vacío
 agregar_item = function(_spr, _nombre) {
+    mostrar_tutorial("inventario", "Abre el inventario con C", "Toca el boton de inventario para ver lo que juntaste");
     var _vacio = -1;
 
     for (var i = 0; i < max_slots_inv; i++) {

@@ -1,5 +1,5 @@
-// Con el juego en pausa se ocultan (el menú de pausa ocupa la pantalla)
-if (esta_en_pausa()) exit;
+// Con el juego en pausa se ocultan (el menú de pausa ocupa la pantalla), y durante los diálogos también
+if (esta_en_pausa() || instance_exists(obj_dialogo)) exit;
 
 var e = escala();
 
@@ -28,8 +28,11 @@ for (var i = 0; i < array_length(botones); i++)
     var by = centro;
     dibujar_boton_circular(bx, by, r, boton.presionado, 1);
 
-    // Ícono de cada botón
-    switch (boton.icono)
+    // Ícono de cada botón. En una escalera el de ataque bajo es una flecha para bajar
+    var icono = boton.icono;
+    if (icono == "ataque_bajo" && en_escalera()) icono = "abajo";
+
+    switch (icono)
     {
         case "izquierda":
             dibujar_triangulo_contorno(bx - 0.35 * r, by, bx + 0.2 * r, by - 0.32 * r, bx + 0.2 * r, by + 0.32 * r, 0.3, 1);
@@ -41,6 +44,10 @@ for (var i = 0; i < array_length(botones); i++)
 
         case "salto":
             dibujar_triangulo_contorno(bx, by - 0.35 * r, bx - 0.32 * r, by + 0.2 * r, bx + 0.32 * r, by + 0.2 * r, 0.3, 1);
+            break;
+
+        case "abajo":
+            dibujar_triangulo_contorno(bx, by + 0.35 * r, bx - 0.32 * r, by - 0.2 * r, bx + 0.32 * r, by - 0.2 * r, 0.3, 1);
             break;
 
         case "ataque":

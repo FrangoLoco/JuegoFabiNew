@@ -39,6 +39,11 @@ posicion = function(boton)
     return [px, py];
 }
 
+en_escalera = function()
+{
+    return instance_exists(obj_player) && obj_player.en_escalera;
+}
+
 esta_en_pausa = function()
 {
     return instance_exists(obj_pausa) && obj_pausa.pausado;

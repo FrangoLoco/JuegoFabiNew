@@ -5,21 +5,7 @@ vida_max = 60; // 3 golpes
 vida = vida_max;
 fuerza_empuje = 0; // Es pesada, no se mueve al recibir golpes
 color_jugo = make_color_rgb(255, 140, 30);
-
-
-// Sprite inicial
-sprite_index = spr_naranja_ojo;
-image_speed = 0.2;
-image_xscale = 2;
-image_yscale = 2;
-
-event_inherited();
-nivel = 3;   // Enemigo más difícil
-monedas = 3;
-vida_max = 60; // 3 golpes
-vida = vida_max;
-fuerza_empuje = 0; // Es pesada, no se mueve al recibir golpes
-color_jugo = make_color_rgb(255, 140, 30);
+color_hojas = make_color_rgb(60, 130, 50);
 
 // Sprite inicial
 sprite_index = spr_naranja_ojo;
@@ -27,21 +13,27 @@ image_speed = 0.2;
 image_xscale = 2;
 image_yscale = 2;
 
-// Variables de gravedad (NUEVO)
+// Espera escondida en el árbol y cae cuando el jugador pasa cerca (ver obj_enemigo_padre)
+emboscada = "esperando";
+distancia_emboscada = 1800;
+
+// Gravedad
 vel_v = 0;
 gravedad = 1;
 vel_max = 12;
 
-// Variables de detección y ataque
-distancia_deteccion = 2000;
-cooldown_ataque = 130;
-puedo_atacar = true;
-ha_disparado = false;
-velocidad_semilla = 16;
-apertura_abanico = 15;
-
-// Estado actual ("idle", "enojada", "ataque")
+// Ataque: se infla temblando ("carga") y luego suelta una ráfaga de semillas, brincando con cada disparo
+// Estados: "idle" -> "carga" -> "rafaga" -> "descanso" -> "idle"
 estado = "idle";
+temporizador = 0;
+distancia_deteccion = 1700;
+tiempo_carga = 50;          // Fotogramas de aviso antes de disparar (en furia, 35)
+disparos_rafaga = 2;        // Semillas por ráfaga (en furia, 3 y en abanico)
+disparos_restantes = 0;
+tiempo_entre_disparos = 18;
+cooldown_ataque = 110;      // Descanso entre ráfagas (en furia, 80)
+velocidad_semilla = 20;
+apertura_abanico = 12;
 
 disparar_semilla = function(angulo)
 {

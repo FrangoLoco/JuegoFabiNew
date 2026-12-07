@@ -25,3 +25,18 @@ draw_sprite_ext(spr_moneda, 0, moneda_x, moneda_y, escala_total, escala_total, 0
 
 draw_set_halign(fa_right);
 dibujar_texto_contorno(texto_derecha, moneda_y, texto_monedas, escala_total, make_color_rgb(255, 220, 60), 4 * escala_hud);
+
+// Aviso de tutorial arriba al centro: aparece rebotando y se desvanece al final
+if (tutorial_tiempo > 0)
+{
+    var transcurrido = tutorial_duracion - tutorial_tiempo;
+    var alfa = min(1, transcurrido / 15, tutorial_tiempo / 30);
+    var rebote = 1 + 0.3 * max(0, 1 - transcurrido / 10);
+    draw_set_alpha(alfa);
+    draw_set_halign(fa_center);
+    draw_set_valign(fa_middle);
+    dibujar_texto_contorno(ancho_gui / 2, 300 * escala_hud, tutorial_texto, 1.2 * escala_hud * rebote, c_white, 5 * escala_hud);
+    draw_set_alpha(1);
+}
+draw_set_halign(fa_left);
+draw_set_valign(fa_top);

@@ -81,8 +81,8 @@
   "swatchColours":null,
   "swfPrecision":0.5,
   "textureGroupId":{
-    "name":"Default",
-    "path":"texturegroups/Default",
+    "name":"tg_cinematica",
+    "path":"texturegroups/tg_cinematica",
   },
   "type":0,
   "VTile":false,

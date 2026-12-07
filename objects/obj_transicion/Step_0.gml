@@ -14,6 +14,7 @@ switch (estado)
             with (obj_inventario) global.inventario_al_entrar = variable_clone(inventario_items);
             audio_stop_sound(snd_pasos);
             io_clear(); // Que la tecla que se estaba presionando no haga nada en la sala nueva
+            global.sala_anterior = room; // obj_player aparece junto a la entrada que regresa aquí
             room_goto(destino);
             estado = "aclarar";
         }

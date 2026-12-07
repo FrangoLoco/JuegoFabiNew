@@ -5,6 +5,15 @@ aparicion = lerp(aparicion, 1, 0.15);
 if (saliendo) exit;
 fundido = max(fundido - 0.06, 0);
 
+// Atajo escondido para probar el juego: F12 lleva a la sala de pruebas (ver obj_debug)
+if (keyboard_check_pressed(vk_f12))
+{
+    saliendo = true;
+    audio_sound_gain(musica, 0, 600);
+    ir_a_sala(rm_debug);
+    exit;
+}
+
 // Mientras el panel de opciones está abierto, él maneja las teclas. Al cerrarse, los botones vuelven a entrar
 var hay_panel = instance_exists(obj_panel_opciones);
 if (panel_abierto && !hay_panel) aparicion = 0;

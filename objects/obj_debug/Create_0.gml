@@ -82,7 +82,14 @@ ejecutar = function(_id)
         case "dialogo_comerciante":
             crear_dialogo([
                 { texto: "¡Bienvenido! Esta es la cara del comerciante.", cara: spr_dialogo_comerciante },
-                { texto: "Todavia no tiene voz ni tienda.", cara: spr_dialogo_comerciante },
+                { texto: "Dialogo oficial:", cara: spr_dialogo_comerciante },
+				{ texto: "¡Saludos! Amables viajeros ¿gustan dar un vistazo a mis productos?", cara: spr_dialogo_comerciante },
+				{ texto: "¡Es para pagar mis colegiaturas!", cara: spr_dialogo_comerciante },
+				{ texto: "Tambien les puedo comprar algunas de sus pertenencias...", cara: spr_dialogo_comerciante },
+				{ texto: "Lo que sea que venga de este bosque me servira para fines educativos", cara: spr_dialogo_comerciante },
+				//Al salir de la tienda
+				{ texto: "¡Un placer hacer negocios contigo!", cara: spr_dialogo_comerciante },
+				
             ]);
             break;
 

@@ -16,8 +16,8 @@ if (!global.tabla_usada)
     dialogo.lineas = [
         { texto: "¡Mira, una tabla!", cara: spr_dialogo_guia_feliz, voz: snd_voz_guia },
         { texto: "...", cara: spr_dialogo_guia_normal },
-        { texto: "¡Sí cabemos los dos! Súbete, yo me agarro de atrás.", cara: spr_dialogo_guia_feliz, voz: snd_voz_guia },
-        { texto: "¡Agárrate fuerte!", cara: spr_dialogo_guia_feliz, voz: snd_voz_guia },
+        { texto: "¡Sí cabemos los dos! Súbete, ya casi llegamos..", cara: spr_dialogo_guia_feliz, voz: snd_voz_guia },
+        { texto: "¡Agárrate!", cara: spr_dialogo_guia_feliz, voz: snd_voz_guia },
     ];
     dialogo.sala_al_terminar = sala_destino;
 }

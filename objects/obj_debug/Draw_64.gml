@@ -14,7 +14,8 @@ if (tiempo_mensaje > 0)
 draw_set_halign(fa_left);
 if (!panel_visible)
 {
-    dibujar_texto_contorno(display_get_gui_width() - 520 * e, panel_y * e, "F1: debug", 0.5 * e, c_white, 3 * e);
+    var re = rect_encabezado();
+    dibujar_texto_contorno(re[0] + 10 * e, panel_y * e, es_movil() ? "DEBUG (toca aqui)" : "F1: debug", 0.5 * e, c_white, 3 * e);
     draw_set_valign(fa_top);
     exit;
 }
@@ -31,13 +32,13 @@ draw_set_alpha(1);
 
 // Información
 var info_x = r0[0];
-var renglon = alto_renglon * e;
+var renglon = alto_renglon() * e;
 var info_y = panel_y * e + renglon / 2;
 var texto_jugador = "Jugador: no hay";
 if (instance_exists(obj_player))
     texto_jugador = "Jugador: " + string(round(obj_player.x)) + ", " + string(round(obj_player.y)) + "  vida " + string(obj_player.vida) + "  " + obj_player.estado;
 
-dibujar_texto_contorno(info_x, info_y, "DEBUG  (F1 ocultar)", 0.55 * e, make_color_rgb(255, 230, 60), 3 * e);
+dibujar_texto_contorno(info_x, info_y, es_movil() ? "DEBUG  (toca para ocultar)" : "DEBUG  (F1 ocultar)", 0.55 * e, make_color_rgb(255, 230, 60), 3 * e);
 dibujar_texto_contorno(info_x, info_y + renglon, "Sala: " + room_get_name(room) + "   FPS: " + string(fps) + " (" + string(round(fps_real)) + ")", 0.42 * e, c_white, 3 * e);
 dibujar_texto_contorno(info_x, info_y + renglon * 2, texto_jugador, 0.42 * e, c_white, 3 * e);
 dibujar_texto_contorno(info_x, info_y + renglon * 3, "Instancias: " + string(instance_count) + "   Enemigos: " + string(instance_number(obj_enemigo_padre)), 0.42 * e, c_white, 3 * e);
@@ -48,7 +49,7 @@ for (var i = 0; i < array_length(acciones); i++)
     var a = acciones[i];
     var r = rect_accion(i);
     var tecla = "";
-    if (a.tecla != -1) tecla = "F" + string(a.tecla - vk_f1 + 1);
+    if (a.tecla != -1 && !es_movil()) tecla = "F" + string(a.tecla - vk_f1 + 1); // En celular no hay teclas
     var estado = "";
     if (a.id == "dios") estado = modo_dios ? "  [SI]" : "  [NO]";
     if (a.id == "hitboxes") estado = ver_hitboxes ? "  [SI]" : "  [NO]";

@@ -1,5 +1,5 @@
 // Con el juego en pausa se ocultan (el menú de pausa ocupa la pantalla), y durante los diálogos también
-if (esta_en_pausa() || instance_exists(obj_dialogo)) exit;
+if (esta_en_pausa() || instance_exists(obj_dialogo) || instance_exists(obj_tienda)) exit;
 
 var e = escala();
 

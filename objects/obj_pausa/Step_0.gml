@@ -3,7 +3,11 @@ var tecla_pausa = keyboard_check_pressed(vk_escape) || keyboard_check_pressed(or
 
 if (!pausado)
 {
-    if (tecla_pausa && instance_exists(obj_player) && !instance_exists(obj_transicion)) pedir_pausa = true;
+    // La tienda y el game over usan Esc para otras cosas y ya detienen el juego
+    var puede_pausar = instance_exists(obj_player) && !instance_exists(obj_transicion) && !instance_exists(obj_tienda) && !instance_exists(obj_game_over);
+    // En celular, si sales de la app (o en PC si se minimiza la ventana) el juego se pausa solo
+    var se_fue = os_is_paused();
+    if ((tecla_pausa || se_fue) && puede_pausar) pedir_pausa = true;
     exit;
 }
 

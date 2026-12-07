@@ -1,3 +1,5 @@
+if (solo_quieta) exit;
+
 if (global.sorpresa_player && !animacion_terminada) {
     sprite_index = spr_guia_revelacion; 
     image_speed = 0.2; 

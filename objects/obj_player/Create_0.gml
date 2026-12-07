@@ -97,7 +97,7 @@ reiniciar_toques();
 if (!instance_exists(obj_pausa)) instance_create_depth(0, 0, -10000, obj_pausa);           // Menú de pausa
 if (!instance_exists(obj_hud)) instance_create_depth(0, 0, -9000, obj_hud);                // Vida y monedas
 if (!instance_exists(obj_inventario)) instance_create_depth(0, 0, -9500, obj_inventario);  // Inventario (se dibuja encima del HUD)
-if (!instance_exists(obj_guia)) instance_create_depth(x - 750, y, depth + 1, obj_guia);    // Guía que sigue al jugador
+if (!instance_exists(obj_guia) && !instance_exists(obj_guia_cine)) instance_create_depth(x - 750, y, depth + 1, obj_guia); // Guía que sigue al jugador (no en las cinemáticas, que tienen la suya)
 if (es_movil() && !instance_exists(obj_controles_tactiles)) instance_create_depth(0, 0, -9800, obj_controles_tactiles); // Botones en pantalla (solo celular o con PROBAR_CONTROLES_TACTILES)
 
 // Frame del HUD de salud
@@ -110,14 +110,14 @@ obtener_frame_salud = function()
 // Recibir daño
 recibir_danio = function(cantidad, tiempo_inmunidad)
 {
-    if (invulnerable) return;
+    if (invulnerable || muerto) return;
 
     vida = max(vida - cantidad, 0);
     avisar_combate(180);
 
     if (vida <= 0)
     {
-        reiniciar_nivel();
+        morir();
     }
     else
     {
@@ -125,6 +125,20 @@ recibir_danio = function(cantidad, tiempo_inmunidad)
         alarm[0] = tiempo_inmunidad;
         sacudir_camara(30);
     }
+}
+
+// Al llegar a 0 de vida: se queda tirado y obj_game_over congela el juego y pregunta si reintentar
+muerto = false;
+morir = function()
+{
+    muerto = true;
+    invulnerable = false; // Que no parpadee
+    sprite_index = spr_player_dead;
+    image_index = 0;
+    image_speed = 0;
+    audio_stop_sound(snd_pasos);
+    sacudir_camara(30);
+    if (!instance_exists(obj_game_over)) instance_create_depth(0, 0, -9900, obj_game_over);
 }
 
 // Cura al jugador. Devuelve false si ya tenía la vida llena (la usa obj_inventario)

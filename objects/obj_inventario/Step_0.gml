@@ -4,7 +4,9 @@ if (tiempo_mensaje > 0) {
 }
 
 // Abrir/Cerrar Inventario
-if (keyboard_check_pressed(ord("C")) || global.toque_inventario)
+// Con la tienda abierta se queda abierto para elegir qué vender
+if (instance_exists(obj_tienda)) inventario_abierto = true;
+else if (keyboard_check_pressed(ord("C")) || global.toque_inventario)
 {
     inventario_abierto = !inventario_abierto;
     

@@ -83,3 +83,6 @@ elegir_principal = function()
     }
 }
 
+// Atajo a la sala de debug en celular (ver Step)
+toques_debug = 0;
+ultimo_toque_debug = 0;

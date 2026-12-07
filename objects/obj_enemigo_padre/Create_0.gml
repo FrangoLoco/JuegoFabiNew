@@ -20,6 +20,100 @@ furia = false;     // Se activa al bajar de la mitad de vida. Cada enemigo decid
 // Colores según el nivel: 1 = amarillo, 2 = naranja, 3 = rosa
 colores_nivel = [c_white, make_color_rgb(255, 230, 60), make_color_rgb(255, 150, 30), make_color_rgb(255, 60, 200)];
 
+// Emboscada: el enemigo espera escondido en los árboles (donde lo pusieron en la sala) y cae cuando el jugador
+// pasa por debajo. Un hijo la activa poniendo emboscada = "esperando" en su Create (limón y naranja)
+// "esperando" -> "aviso" (caen hojas y sale la sombra) -> "cayendo" -> "lista" (ya se comporta normal)
+emboscada = "lista";
+distancia_emboscada = 1500; // Qué tan cerca (en horizontal) tiene que pasar el jugador
+tiempo_aviso = 50;
+temporizador_emboscada = 0;
+vel_caida = 0;
+y_suelo_emboscada = 0;
+color_hojas = make_color_rgb(70, 150, 60);
+
+// Mientras está escondido no se ve, no hace daño ni recibe golpes
+esta_escondido = function()
+{
+    return emboscada == "esperando" || emboscada == "aviso";
+}
+
+// Los hijos lo llaman al inicio de su Step: if (actualizar_emboscada()) exit;
+// Devuelve true mientras la emboscada no termina (el hijo no debe moverse ni atacar)
+actualizar_emboscada = function()
+{
+    switch (emboscada)
+    {
+        case "lista":
+            return false;
+
+        case "esperando":
+            if (!instance_exists(obj_player)) return true;
+            if (abs(obj_player.x - x) > distancia_emboscada || obj_player.y < y) return true;
+
+            // Cae desde justo arriba de la cámara para que se vea toda la caída. Si lo pusieron más abajo,
+            // sube hasta ahí, a menos que choque antes con un techo (por ejemplo el piso de arriba)
+            var arriba = camera_get_view_y(view_camera[0]) - abs(sprite_height);
+            if (y < arriba) y = arriba;
+            else while (y - 16 > arriba && !place_meeting(x, y - 16, obj_colision)) y -= 16;
+            var suelo = collision_line(x, y, x, room_height, obj_colision, false, true);
+            y_suelo_emboscada = (suelo != noone) ? suelo.bbox_top : room_height;
+            emboscada = "aviso";
+            temporizador_emboscada = tiempo_aviso;
+
+            // "!" en la orilla de arriba de la pantalla, justo encima de donde va a caer
+            var aviso = instance_create_depth(x, camera_get_view_y(view_camera[0]) + 250, -1000, obj_texto_flotante);
+            aviso.texto = "!";
+            aviso.color = make_color_rgb(255, 230, 60);
+            aviso.escala = 3;
+            aviso.vel_y = 0;
+            aviso.duracion = tiempo_aviso;
+            return true;
+
+        case "aviso":
+            // Se mueven las hojas: caen algunas desde arriba de la pantalla
+            temporizador_emboscada -= 1;
+            if (temporizador_emboscada mod 3 == 0)
+            {
+                var arriba = max(y, camera_get_view_y(view_camera[0]));
+                crear_particulas(x + random_range(-300, 300), arriba, 2, color_hojas, 6);
+            }
+            if (temporizador_emboscada <= 0)
+            {
+                emboscada = "cayendo";
+                vel_caida = 10;
+                avisar_combate(150);
+            }
+            return true;
+
+        case "cayendo":
+            // Cae rápido pero sin llegar a verse borroso
+            vel_caida = min(vel_caida + 2.2, 60);
+            escala_x = 0.8; // Estirado por la velocidad
+            escala_y = 1.25;
+
+            if (place_meeting(x, y + vel_caida, obj_colision))
+            {
+                while (!place_meeting(x, y + 1, obj_colision)) y += 1;
+
+                // Aterrizaje: se aplasta, levanta tierra y tiembla la pantalla
+                emboscada = "lista";
+                escala_x = 1.6;
+                escala_y = 0.5;
+                crear_particulas(x, y_suelo_emboscada, 12, make_color_rgb(150, 120, 90), 28);
+                crear_particulas(x, y_suelo_emboscada, 6, color_hojas, 20);
+                sacudir_camara(25);
+                mostrar_tutorial("atacar", "Ataca con Z", "Toca el boton de ataque");
+                mostrar_tutorial("ataque_bajo", "Ataque bajo con X (o abajo + Z)", "Toca el boton de ataque bajo");
+            }
+            else
+            {
+                y += vel_caida;
+            }
+            return true;
+    }
+    return false;
+}
+
 // Cuánto daño extra recibe según el ataque del jugador ("alto" o "bajo"). Los hijos lo sobrescriben
 multiplicador_golpe = function(_tipo)
 {

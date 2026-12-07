@@ -1,4 +1,5 @@
-var tecla_pausa = keyboard_check_pressed(vk_escape) || keyboard_check_pressed(ord("P")) || global.toque_pausa;
+// vk_backspace también es el botón de atrás en Android
+var tecla_pausa = keyboard_check_pressed(vk_escape) || keyboard_check_pressed(ord("P")) || keyboard_check_pressed(vk_backspace) || global.toque_pausa;
 
 if (!pausado)
 {

@@ -41,15 +41,27 @@ if (inventario_abierto)
         }
     }
 
-    // Mouse: pasar encima selecciona, clic usa
+    // Mouse: pasar encima selecciona
     var capa = obtener_capa_inventario();
-    for (var i = 0; i < max_slots_inv; i++)
+    if (mouse_se_movio)
     {
-        var pos = posicion_slot(capa, i);
-        if (point_distance(mouse_x_gui, mouse_y_gui, pos.x, pos.y) > inv_medio_slot * capa.esc) continue;
+        for (var i = 0; i < max_slots_inv; i++)
+        {
+            var pos = posicion_slot(capa, i);
+            if (point_distance(mouse_x_gui, mouse_y_gui, pos.x, pos.y) <= inv_medio_slot * capa.esc) slot_seleccionado = i;
+        }
+    }
 
-        if (mouse_se_movio) slot_seleccionado = i;
-        if (mouse_check_button_pressed(mb_left)) intentar_usar_slot(i);
-        break;
+    // Clic o toque (con cualquier dedo) usa el objeto de ese espacio
+    var toques = toques_nuevos();
+    for (var t = 0; t < array_length(toques); t++)
+    {
+        for (var i = 0; i < max_slots_inv; i++)
+        {
+            var pos = posicion_slot(capa, i);
+            if (point_distance(toques[t][0], toques[t][1], pos.x, pos.y) > inv_medio_slot * capa.esc) continue;
+            intentar_usar_slot(i);
+            break;
+        }
     }
 }

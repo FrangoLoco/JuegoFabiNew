@@ -1,57 +1,73 @@
-if (indice_linea >= array_length(lineas)) exit; 
-
-tiempo_anim_burbuja += vel_anim_burbuja;
-tiempo_anim_cara += vel_anim_cara;
-
-frame_burbuja = floor(tiempo_anim_burbuja) mod sprite_get_number(spr_dialogo_burbuja);
-frame_cara = floor(tiempo_anim_cara) mod sprite_get_number(lineas[indice_linea].cara);
+if (indice_linea >= array_length(lineas)) exit;
 
 var linea_actual = lineas[indice_linea];
+var escribiendo = caracteres_mostrados < string_length(linea_actual.texto);
 
-if (caracteres_mostrados < string_length(linea_actual.texto)) {
-    tiempo_letra += velocidad_texto;
-    
-    if (tiempo_letra >= 1) {
-        caracteres_mostrados += 1;
-        tiempo_letra = 0;
-        
-        var tiene_voz = variable_struct_exists(linea_actual, "voz");
-        
-        if (tiene_voz) {
+// 1. Ir mostrando el texto letra por letra
+if (escribiendo) {
+    if (pausa_letra > 0) {
+        pausa_letra -= 1;
+    } else {
+        tiempo_letra += velocidad_texto;
+
+        if (tiempo_letra >= 1) {
+            caracteres_mostrados += 1;
+            tiempo_letra = 0;
+
+            // Después de un signo de puntuación se detiene un momento, como cuando alguien habla
             var letra_actual = string_char_at(linea_actual.texto, caracteres_mostrados);
-            
-            if (letra_actual != " " && letra_actual != letra_anterior) {
-                contador_sonido_letra += 1;
-                
-                if (contador_sonido_letra >= 2) {
-                    if (!audio_is_playing(linea_actual.voz)) {
-                        audio_play_sound(linea_actual.voz, 1, false, 1, random_range(0.9, 1.1));
-                    }
-                    contador_sonido_letra = 0; 
-                }
-            }
-            letra_anterior = letra_actual;
+            if (string_pos(letra_actual, ".,!?;:") > 0) pausa_letra = 10;
         }
     }
 }
 
-if (keyboard_check_pressed(vk_space) || keyboard_check_pressed(ord("Z")) || keyboard_check_pressed(vk_enter)) {
-    if (caracteres_mostrados < string_length(linea_actual.texto)) {
+// Habla mientras salen letras; se calla en las pausas y al terminar la línea (o al saltarla)
+var hablando = escribiendo && pausa_letra <= 0;
+
+// 2. Animaciones. La cara solo mueve la boca mientras habla; callada se queda con la boca cerrada,
+// que en los sprites de caras es el último frame (el 0 es con la boca abierta)
+tiempo_anim_burbuja += vel_anim_burbuja;
+frame_burbuja = floor(tiempo_anim_burbuja) mod sprite_get_number(spr_dialogo_burbuja);
+
+var frames_cara = sprite_get_number(linea_actual.cara);
+if (hablando) {
+    tiempo_anim_cara += vel_anim_cara;
+    frame_cara = floor(tiempo_anim_cara) mod frames_cara;
+} else {
+    frame_cara = frames_cara - 1;
+}
+
+// 3. Voz: mientras salen letras suenan sílabas sueltas del audio de la voz, una detrás de otra.
+// Cada sílaba se toca completa (nunca se corta a la mitad) y la siguiente empieza cuando termina la anterior.
+// En las pausas de puntuación y al terminar la línea ya no empiezan más, y la última termina sola
+if (voz_actual != -1 && current_time >= voz_fin) {
+    audio_stop_sound(voz_actual);
+    voz_actual = -1;
+}
+if (voz_actual == -1 && hablando && variable_struct_exists(linea_actual, "voz")) {
+    tocar_silaba(linea_actual.voz);
+}
+
+// 4. Avanzar: teclado, clic o toque en cualquier parte de la pantalla
+var avanzar = keyboard_check_pressed(vk_space) || keyboard_check_pressed(ord("Z")) || keyboard_check_pressed(vk_enter)
+    || array_length(toques_nuevos()) > 0;
+
+if (avanzar) {
+    if (escribiendo) {
+        // Muestra toda la línea de golpe (la voz se corta en el siguiente fotograma)
         caracteres_mostrados = string_length(linea_actual.texto);
-    } 
+        pausa_letra = 0;
+    }
     else {
         indice_linea += 1;
         caracteres_mostrados = 0;
         tiempo_letra = 0;
-        tiempo_anim_cara = 0; 
-        letra_anterior = ""; 
-        contador_sonido_letra = 0; 
+        tiempo_anim_cara = 0;
+        pausa_letra = 0;
+
 
         if (indice_linea >= array_length(lineas)) {
-            if (variable_struct_exists(linea_actual, "voz")) {
-                audio_stop_sound(linea_actual.voz); 
-            }
-            room_goto(rm_01); 
+            if (sala_al_terminar != -1) ir_a_sala(sala_al_terminar);
             instance_destroy();
             exit;
         }

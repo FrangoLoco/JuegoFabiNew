@@ -14,7 +14,10 @@ jumpsp = -60;       // Incrementado a -11 para asegurar que salte por encima de 
 
 // Control de estados y tiempos
 tiempo_espera = 60; // 60 fotogramas = 1 segundo de espera
-temporizador = tiempo_espera;
+temporizador = 40;  // Al caer del árbol espera un poco y salta hacia el jugador
+
+// Espera escondido en el árbol y cae cuando el jugador pasa cerca (ver obj_enemigo_padre)
+emboscada = "esperando";
 tiempo_anticipacion = 18; // Fotogramas que se agacha y tiembla antes de saltar (le avisa al jugador)
 
 // Persecución: si ve al jugador salta hacia él en vez de saltar al azar

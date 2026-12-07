@@ -93,7 +93,7 @@ if (inventario_alpha > 0.01)
         if (item_elegido != undefined)
         {
             dibujar_texto_contorno(etiqueta_x, etiqueta_y - 22 * esc_inv, item_elegido.nombre, 0.5 * esc_inv, c_white, 2 * esc_inv);
-            dibujar_texto_contorno(etiqueta_x, etiqueta_y + 30 * esc_inv, descripcion_item(item_elegido.spr) + "  -  tecla " + string(slot_seleccionado + 1), 0.33 * esc_inv, make_color_rgb(190, 200, 220), 2 * esc_inv);
+            dibujar_texto_contorno(etiqueta_x, etiqueta_y + 30 * esc_inv, descripcion_item(item_elegido.spr) + (es_movil() ? "  -  toca para usar" : "  -  tecla " + string(slot_seleccionado + 1)), 0.33 * esc_inv, make_color_rgb(190, 200, 220), 2 * esc_inv);
         }
         else
         {

@@ -1,3 +1,5 @@
+if (other.esta_escondido()) exit; // Enemigo escondido en un árbol esperando para caer
+
 // Cada enemigo solo recibe daño una vez por golpe, aunque el hitbox siga encima de él
 if (!array_contains(golpeados, other.id))
 {

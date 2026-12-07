@@ -1,5 +1,6 @@
 // Efectos comunes de los enemigos (estirar/aplastar, retroceso, destello)
 event_inherited();
+if (actualizar_emboscada()) exit; // Escondido en el árbol o cayendo
 
 // 1. Aplicar Gravedad constantemente
 vsp = vsp + grv;

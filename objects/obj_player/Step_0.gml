@@ -1,6 +1,14 @@
 // Durante el fundido entre salas el jugador se queda quieto
 if (instance_exists(obj_transicion)) exit;
 
+// Durante un diálogo también (Z, espacio y el clic avanzan el texto)
+if (instance_exists(obj_dialogo))
+{
+    audio_stop_sound(snd_pasos);
+    sprite_index = spr_player_idle;
+    exit;
+}
+
 // 1. Entradas de Control (teclado o botones táctiles en celular)
 var key_left = keyboard_check(vk_left) || keyboard_check(ord("A")) || global.toque_izquierda;
 var key_right = keyboard_check(vk_right) || keyboard_check(ord("D")) || global.toque_derecha;
@@ -77,12 +85,30 @@ else
     }
     x += hsp;
 
+    // Salir por la izquierda de rm_02 regresa a rm_01. En las demás orillas no se puede salir de la sala
+    if (room == rm_02 && x < 0) ir_a_sala(rm_01);
+    x = clamp(x, 0, room_width);
+
     if (place_meeting(x, y + vsp, obj_colision))
     {
         while (!place_meeting(x, y + sign(vsp), obj_colision)) y += sign(vsp);
         vsp = 0;
     }
     y += vsp;
+}
+
+// Red de seguridad: si se cae por un hueco de la sala, regresa al último suelo que pisó
+if (en_suelo && !en_escalera)
+{
+    ultimo_suelo_x = x;
+    ultimo_suelo_y = y;
+}
+if (y > room_height + 300)
+{
+    x = ultimo_suelo_x;
+    y = ultimo_suelo_y;
+    vsp = 0;
+    sacudir_camara(20);
 }
 
 // 3. Ataque

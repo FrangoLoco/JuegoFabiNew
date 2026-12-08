@@ -17,10 +17,10 @@ panel_abierto = false; // Para saber cuándo se cierra el panel de opciones
 
 // Créditos (la fuente no tiene acentos)
 creditos = [
-    "Aninly-Mel",
-    "FrangoLoco",
-    "Gilberto",
-    "Nissy Nini",
+	"Nissyninya - ARTE E HISTORIA",
+    "Aninly-Mel - SONIDOS",
+    "FrangoLoco - PROGRAMACIÓN",
+    "Gilberto - PROGRAMACIÓN",
 ];
 
 // Fundido a negro: empieza en negro y aclara. Al elegir JUGAR, obj_transicion se encarga del cambio de sala

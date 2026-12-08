@@ -5,8 +5,8 @@ if (!instance_exists(obj_dialogo)) {
         { texto: "¡Oh! Te asusté ¿Verdad?", cara: spr_dialogo_guia_feliz, voz: snd_voz_guia },
         { texto: "¿Estás perdid@?", cara: spr_dialogo_guia_feliz, voz: snd_voz_guia },
         { texto: "¡No te preocupes, yo se como salir del bosque!", cara: spr_dialogo_guia_feliz, voz: snd_voz_guia },
-        { texto: "Recuerdo que había una escalera por aquí, yo te guio...", cara: spr_dialogo_guia_feliz, voz: snd_voz_guia },
-        { texto: "Pero, de los enemigos te encargas tú..", cara: spr_dialogo_guia_feliz, voz: snd_voz_guia },
+        { texto: "Recuerdo que había una escalera por aquí, encuentrala, yo te sigo...", cara: spr_dialogo_guia_feliz, voz: snd_voz_guia },
+        { texto: "Pero, de los enemigos te encargas tú...", cara: spr_dialogo_guia_feliz, voz: snd_voz_guia },
         { texto: "...", cara: spr_dialogo_guia_normal },
         { texto: "Yo...emmmm...me lastime la rodilla...?", cara: spr_dialogo_guia_feliz, voz: snd_voz_guia },
     ];

@@ -48,6 +48,6 @@ switch (estado)
         break;
         
     case "sorpresa":
-        tiempo_estado += 1;
+        tiempo_estado += 3;
         break;
 }
